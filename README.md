@@ -1,92 +1,182 @@
-# trans2prot: GATention
+# Benchmark
 
-**GATention** predicts protein abundance from bulk RNA-seq of cancer cell lines. It learns a gene–gene network with a gated graph attention network (GATv2), splits the network into Leiden modules, and predicts each protein with a kernel ridge regression whose kernel is an attention-weighted sum of module kernels.
+Notebook: [`trans2prot_benchmark_pilot.ipynb`](trans2prot_benchmark_pilot.ipynb)
 
-## Algorithm
+GATention is compared with eight T2Pdecoder-family models on the same data, the same splits and the same evaluation function.
 
-- **Whole-transcriptome Gene Graph:** Uses every gene that is observed and variable in the training cell lines (36,359 genes, including lncRNAs and pseudogenes), with no expression filter. Each gene is linked to its 16 most correlated genes (log1p TPM, tissue-centred) to form the candidate graph.
-- **Gated GATv2 Network Learning:** A GATv2 with learnable per-edge gates (L1 penalty), a "sink" option and 16-dimensional gene embeddings is trained to reconstruct masked gene expression from neighbouring genes. The gates decide which candidate edges stay in the network.
-- **Edge Selection and Leiden Modules:** For each gene, the 4 neighbours with the highest gate × correlation score are kept (119,415 edges). Leiden clustering splits the network into 336 gene modules at a resolution chosen by stability, held-out coherence and a no-giant-module rule.
-- **Cell-specific GAT View:** For each cell line, the trained GAT re-predicts every gene from its neighbours using that cell line's own edge attention. This gives a second, network-smoothed view of the transcriptome.
-- **Module Kernels with GAT Module Attention:** Each protein's kernel is a weighted sum of module kernels (RNA + GAT view). The weights come from a softmax over 4 GAT-graph features of each protein–module pair (1-hop and 2-hop edge mass, own-module flag, module size), so only 4 attention parameters (β) are learned.
-- **Cognate-adaptive Neighbour Kernel:** A kernel on the protein's own gene and its 8 strongest GAT neighbours is added. Its weight grows with how well the protein tracks its own RNA in the training data.
-- **Rank-Gauss Kernel Ridge Regression:** Each protein is trained on rank-Gaussian scores and mapped back to its training distribution. All settings are chosen by tissue-grouped cross-validation inside the training set.
+## 2-1. Compared Models
 
-## Key Novelty
+| Source | Model | Description |
+|---|---|---|
+| T2Pdecoder paper (Lucienxy/T2Pdecoder V1.0.0) | **T2Pdecoder (paper)** | Paper recipe (CLIP pre-training → BN-VAE) retrained on each split's Train set |
+| T2Pdecoder mechanism study | **M0 T2Pdecoder** | Released pan-cancer CLIP encoders (frozen) + BN-VAE decoder fitted on Train |
+| | **M1 control** | M0 + per-protein Ridge that corrects the M0 residual with the cognate RNA |
+| | **M2-H1** | M1 + RNA × TEDD translation priors (TE, TE IQR, TR, EVI) |
+| | **M3-H3** | M1 + translation machinery scores (ribosome RPL/RPS, initiation EIF, elongation EEF) and RNA × score |
+| | **M4-H6** | M1 + POSTAR3 RBP binding score |
+| | **M5-ALL** | M1 + H1 + H3 + TE × H3 + H6 (15 features) |
+| | **M6-MLP** | Per-protein MLP (8 → 32 → 1) on the M3-H3 features |
+| This work | **GATention** | GAT gene graph → Leiden modules → module kernels (RNA + cell-specific GAT view) + GAT module attention → kernel ridge |
 
-- **Network-defined Feature Groups:** Gene modules come from a network that the GAT learns while reconstructing expression. They are not taken from fixed pathway databases.
-- **Non-coding Genes as Network Context:** lncRNAs and pseudogenes stay in the graph on purpose. Ribosomal pseudogene modules later turn out to carry signal for ribosomal proteins.
-- **Interpretable Additive Prediction:** The prediction splits exactly into per-module contributions. Errors can be traced back from protein → module → gene → GAT neighbour for each cell line.
-- **Robust Transfer to Unseen Tissues:** Module-level expression patterns are more conserved across tissues than single-gene RNA. GATention keeps its accuracy when whole tissues are held out.
+## 2-2. Fair Comparison Setup
 
-## Model Strengths
+### Dataset
 
-<img src="figures/overview/gat_network.png" width="720" alt="GAT-weighted gene network with Leiden modules" />
+| Attribute | Description |
+|---|---|
+| RNA | 923 cell lines × 36,366 genes, log2(TPM + 1) |
+| Protein | 300 protein z-scores with no missing values and high variance |
+| Cognate RNA | All 300 proteins have their own gene in the RNA matrix |
+| Tissues | 28 |
+| Source | Pilot matrices built from the Sanger Cell Model Passports RNA-seq and proteomics |
 
-- **Learned Gene Network:** The GAT network reconstructs held-out expression better than a correlation top-4 network built from the same candidates, and its edges also co-vary at the protein level, which the graph never saw.
+### Splits
 
-<img src="figures/overview/gatention_validation.png" width="100%" alt="GATention validation performance" />
+| Split | Train | Test | Description |
+|---|---|---|---|
+| `random` | 738 | 185 | Random 20% holdout, seed 42 |
+| `leave_tissue_out` | 662 | 261 | Whole tissues held out, seed 42 (Adrenal Gland, Esophagus, Haematopoietic and Lymphoid, Large Intestine, Small Intestine, Thyroid) |
+| `notebook_tvt` | 644 | 133 | Proteomics Train / Test cell lines of the GATention notebook (Validation unused) |
+| Tissue seeds 1–8 | – | 119–370 | 8 extra `GroupShuffleSplit` tissue holdouts (2-5) |
 
-- **Prediction Accuracy:** On the Sanger proteomics data (8,294 proteins, 146 validation cell lines), GATention raises the mean per-protein Spearman ρ from 0.356 (attention → MLP) to **0.419**. Pooled Spearman across all validation pairs is 0.891.
+The `random` and `leave_tissue_out` test sets were checked to be identical to the pilot's own test sets.
 
-<img src="figures/overview/benchmark_model_comparison.png" width="100%" alt="Benchmark against T2Pdecoder models" />
+### Evaluation
 
-- **Benchmark Performance:** Against T2Pdecoder (paper) and the seven T2Pdecoder mechanism-study models (M0–M6), GATention ranks first on all three splits (median ρ 0.676 / 0.607 / 0.644) and wins all 8 extra held-out-tissue splits (mean 0.585, SD 0.014).
+- **Primary metric:** median of the per-protein Spearman ρ on test cell lines (the same primary metric as the mechanism study).
+- **Other metrics:** per-protein Pearson, pooled MSE, RMSE, MAE and R². Only proteins with ≥ 8 test observations are scored.
+- **Training scope:** every model is fitted on each split's Train cell lines only. Standardisation, hyperparameter selection and early stopping also stay inside Train.
 
-<img src="figures/overview/reason_own_module.png" width="100%" alt="Failure proteins concentrated in the ribosome module" />
+### Model-specific Settings
 
-- **Biological Interpretation:** The hardest proteins to predict are concentrated in the ribosome module (module 120). Their residuals move together, which points to a protein-level shared factor (complex stoichiometry) that RNA alone does not carry.
+| Model | Settings |
+|---|---|
+| T2Pdecoder (paper) | Original `src/model.py`; CLIP 100 epochs (batch 68, lr 5e-4); BN-VAE 200 epochs (batch 184, lr 5e-4, KLD weight 1); best epoch by a 10% inner holdout. Of the 18,860 input genes, 18,476 are in the pilot RNA; missing genes are set to 0 after z-scoring as in the original `process.py` |
+| M0–M6 | Model definitions and selection rules of the mechanism study. Train is split 85 / 15% (seed 20261016); the 15% plays the role of the study's validation set (M0 epoch, Ridge α from 1e-4 to 1e3, MLP early stopping with patience 15) |
+| GATention | GAT graph and modules from the GATention notebook (`gat_grn_model.pt`, `gat_grn_modules.tsv`, `gat_grn_edges.tsv`); 337 kernel blocks (336 Leiden modules + one block for genes outside the graph); β by tissue-grouped 4-fold CV and shared settings by tissue-grouped 5-fold CV inside Train |
 
-## Workflow
+---
 
-| Step | Process | Description |
-|:---:|---|---|
-| **01** | [**GATention Model**](../../tree/GATention-Model) | Data profiling (Sanger RNA-seq, proteomics, DepMap 23Q4), gated GATv2 network learning and validation, Leiden module selection, module attention, and the final GATention predictor on 8,294 proteins. |
-| **02** | [**Benchmark**](../../tree/Benchmark) | Comparison with T2Pdecoder (paper) and T2Pdecoder mechanism-study models M0–M6 on the same data, splits and metrics, including 8 extra held-out-tissue splits. |
-| **03** | [**Biological Finding**](../../tree/Biological-Finding) | Which network modules help or hurt protein prediction, why some proteins fail, and reverse attention tracing of errors from protein to module, gene and GAT neighbour. |
+## 2-3. Results on the Three Splits
 
-## Repository Layout
+<img src="figures/benchmark_model_comparison.png" width="100%" alt="Model comparison" />
 
-Each branch holds the notebook, result tables and figures of its step, plus a detailed README. The `main` branch holds the shared network files used by all three steps.
+| Rank | Model | random | leave_tissue_out | notebook_tvt | Mean of 3 | Mean MSE |
+|:---:|---|---|---|---|---|---|
+| **1** | **GATention** | **0.676** | **0.607** | **0.644** | **0.643** | **0.578** |
+| 2 | M5-ALL | 0.486 | 0.459 | 0.483 | 0.476 | 0.745 |
+| 3 | M6-MLP | 0.475 | 0.440 | 0.487 | 0.467 | 0.756 |
+| 4 | M3-H3 | 0.465 | 0.431 | 0.489 | 0.462 | 0.763 |
+| 5 | T2Pdecoder (paper) | 0.521 | 0.287 | 0.505 | 0.438 | 0.865 |
+| 6 | M4-H6 | 0.444 | 0.421 | 0.418 | 0.428 | 0.790 |
+| 7 | M1 control | 0.386 | 0.386 | 0.394 | 0.389 | 0.830 |
+| 8 | M2-H1 | 0.386 | 0.386 | 0.393 | 0.389 | 0.830 |
+| 9 | M0 T2Pdecoder | 0.203 | 0.234 | 0.185 | 0.207 | 1.106 |
+
+Values are median per-protein Spearman ρ (300 proteins). MSE is in protein z-score² units (lower is better).
+
+### Per-protein Comparison
+
+<img src="figures/benchmark_paired_vs_best_other.png" width="100%" alt="Per-protein comparison with the strongest other model" />
+
+- Against the strongest other model (M5-ALL), GATention is better for 95–100% of proteins, depending on the split. Paired Wilcoxon p-values are all close to 0.
+- Median per-protein gain over T2Pdecoder (paper): +0.131 (random), +0.289 (leave_tissue_out), +0.118 (notebook_tvt).
+
+### Observed vs Predicted
+
+<img src="figures/benchmark_observed_vs_predicted.png" width="100%" alt="Observed vs predicted, random split" />
+
+Test-set density on the `random` split for T2Pdecoder (paper), M5-ALL and GATention, on the same scale.
+
+---
+
+## 2-4. Eight Extra Held-out-tissue Splits
+
+A single `leave_tissue_out` split depends heavily on which tissues happen to be held out. Eight more tissue-grouped splits (seeds 1–8, 20% test) were therefore run for all nine models.
+
+<img src="figures/benchmark_tissue_seeds.png" width="90%" alt="Held-out tissue splits" />
+
+| Model | Mean ρ | SD ρ | GATention wins (of 8) | Mean pooled MSE |
+|---|---|---|---|---|
+| **GATention** | **0.585** | **0.014** | – | **0.694** |
+| M5-ALL | 0.415 | 0.062 | 8 | 1.643 |
+| M4-H6 | 0.409 | 0.064 | 8 | 0.897 |
+| M3-H3 | 0.399 | 0.049 | 8 | 1.771 |
+| M6-MLP | 0.398 | 0.047 | 8 | 2.014 |
+| T2Pdecoder (paper) | 0.393 | 0.047 | 8 | 0.941 |
+| M1 control | 0.385 | 0.050 | 8 | 0.927 |
+| M2-H1 | 0.382 | 0.058 | 8 | 0.929 |
+| M0 T2Pdecoder | 0.187 | 0.078 | 8 | 1.230 |
+
+- GATention wins all 8 splits against all 8 models.
+- Its SD across splits (0.014) is 3–5 times smaller than that of the other models (0.047–0.078).
+- On seed 5 (147 test lines), every other model drops sharply (M0 0.013, M1–M6 0.25–0.30), while GATention stays at 0.561.
+
+---
+
+## 2-5. Which Modules Drive GATention
+
+<img src="figures/benchmark_module_attribution.png" width="100%" alt="Module attribution" />
+
+Because the prediction is a sum of module contributions, each module's share of the prediction variance across test cell lines can be measured.
+
+| Module | Genes | Mean share | Lead proteins |
+|---|---|---|---|
+| module 3 | 431 | 4.6% | GOLGA2, RPL9, RPS3A |
+| module 20 | 254 | 4.0% | YWHAH, PARP1, STMN1 |
+| module 120 | 105 | 3.4% | RPS3, RPL7, RACK1 |
+| module 19 | 254 | 2.8% | MRPL4, COX5B, PTBP1 |
+| module 58 | 172 | 2.7% | CFL1, STIP1, UBE2N |
+| module 13 | 275 | 2.7% | PSMC3, EIF2S1, OPA1 |
+| module 15 | 267 | 1.8% | VDAC1, ETF1, EIF4B |
+
+- Learned β prefers modules reached through **2-hop** GAT paths on every split (+0.15 to +0.43).
+- Ribosome (module 120, module 5) and translation initiation / termination modules (module 13, module 15) contribute strongly. This matches why the hand-made translation machinery score of M3-H3 helped; GATention finds such axes from the data and weights them per protein.
+- No single module dominates (maximum 4.6%).
+
+---
+
+## 2-6. Interpretation of the Comparison Models
+
+| Model | Interpretation |
+|---|---|
+| T2Pdecoder (paper) | Better than M0–M6 when the test tissues are seen in training (random 0.521, notebook_tvt 0.505), but drops when whole tissues are held out (0.287; 8 extra splits 0.393). The CLIP embedding appears to carry much tissue identity, which does not transfer to unseen tissues |
+| M0 | Lowest (ρ ≈ 0.2). The released encoder was trained on CPTAC tumours with a 5,738-protein panel; only 280 pilot proteins overlap and the rest are filled with 0 |
+| M1 | Adding the cognate RNA raises ρ from 0.2 to 0.39: the cognate RNA is the strongest single signal |
+| M2-H1 | Same as M1. TEDD values are constant per protein, so RNA × TEDD is almost collinear with RNA (as in the original study) |
+| M3-H3 | Translation machinery scores add +0.07: global translation capacity explains part of protein level |
+| M4-H6 | Better than M3 on the 8 extra splits (0.409) and in MSE, worse on the 3-split mean |
+| M5-ALL | Best comparison model |
+| M6-MLP | No gain over the Ridge-based M3; a few hundred samples per protein are not enough for a non-linear model |
+
+The high mean MSE of M3, M5 and M6 on the extra splits (1.6–2.0) seems to come from RNA × score interaction values of unseen tissues falling outside the training range. The rank metric ρ is affected much less.
+
+---
+
+## 2-7. Limitations
+
+- M0–M6 are ports of the mechanism-study code to the pilot data. Hyperparameters other than Ridge α keep their original values; tuning them for this data could raise some models.
+- T2Pdecoder (paper) was retrained per split with the paper's recipe; the paper's original weights were not used.
+- The GAT graph and modules were trained once on RNA from the GATention notebook's Train cell lines. No protein values were used, but test cell lines of the `random` and `leave_tissue_out` splits may have contributed RNA to the graph structure.
+- All results are on the pilot panel (923 cell lines, 300 proteins). Generalisation to other protein panels or tumour tissue must be checked separately.
+
+## Files in This Branch
 
 | File | Description |
 |---|---|
-| `gat_grn_model.pt` | Trained gated GATv2 weights and input preprocessing statistics |
-| `gat_grn_edges.tsv` | Selected GAT network edges (119,415) with edge scores |
-| `gat_grn_modules.tsv` | Leiden module assignment of the 36,359 graph genes |
-| `notebook_tvt_protein_split.tsv` | Fixed Train / Validation / Test cell-line split of the proteomics data |
-| `requirements.txt` | Python packages used |
+| `trans2prot_benchmark_pilot.ipynb` | Full notebook with outputs |
+| `benchmark_pilot_metrics.tsv` | Aggregate metrics per split and model |
+| `benchmark_pilot_per_protein.tsv` | Per-protein Pearson, Spearman, MSE, RMSE and R² per split and model |
+| `figures/benchmark_*.png` | Figures shown above |
 
-## Data
+## External Dependencies
 
-| Source | File | Use |
-|---|---|---|
-| Sanger Cell Model Passports | `rnaseq_all_20260323.csv.gz` | RNA-seq (rsem_tpm), 1,566 cell lines × 41,145 genes |
-| Sanger Cell Model Passports | `Proteomics_20250211.zip` | Protein intensity, 948 cell lines × 8,453 proteins |
-| Sanger Cell Model Passports | `model_list_latest.csv.gz`, `gene_identifiers_latest.csv.gz` | Cell-line and gene metadata |
-| DepMap 23Q4 | `OmicsExpressionProteinCodingGenesTPMLogp1_23Q4.csv` | Comparison expression matrix (EDA) |
-| GENCODE v49 | `gencode_v49_gene_biotypes.tsv` | Gene biotype annotation |
+The notebook reads inputs that are not part of this repository:
 
-Raw data are not included in this repository. Place them under `data/raw/` and `data/reference/` next to the code folder.
+| Input | Used for |
+|---|---|
+| trans2prot pilot project (`data/`, `results/predictions.csv.gz`) | RNA / protein matrices and the pilot test sets |
+| T2Pdecoder V1.0.0 source (`src/model.py`, gene and protein lists, released pan-cancer encoders) | T2Pdecoder (paper) and M0 |
+| T2Pdecoder mechanism-study repository (`config/study_config.json`, TEDD and POSTAR3 priors) | M0–M6 |
 
-## Discussion
-
-### 1. Potential Applications
-- Estimates protein abundance for cell lines or samples that have RNA-seq but no proteomics.
-- Shows which gene modules drive each protein's prediction, which can guide hypotheses about post-transcriptional regulation.
-- Flags samples whose RNA profile is broken (for example MZ1-PC) through unusually large prediction errors.
-
-### 2. Methodological Advantages
-- Combines a learned gene network, module-level kernels and a small attention model (4 parameters), so it stays stable with a few hundred training cell lines.
-- Selects all settings with tissue-grouped cross-validation, which avoids the optimistic tuning that leave-one-out gives when cell lines of the same tissue predict each other.
-- Gives an exact additive decomposition of each prediction, not a post-hoc approximation.
-
-### 3. Limitations
-- The GAT graph was trained once on RNA from the main notebook's Train cell lines. No protein values were used, but some test cell lines of other splits may have contributed RNA to the graph structure.
-- The benchmark uses a 300-protein pilot panel of highly expressed, mostly housekeeping proteins.
-- "Helps" or "hurts" in the biological analysis refers to prediction, not to evidence of translational regulation.
-
-### 4. Future Directions
-- Predict protein complexes (such as the ribosome) jointly, as a shared complex factor plus protein-specific deviations.
-- Let module attention depend on cell-line lineage, so lineage marker modules do not mislead predictions in other lineages.
-- Add RNA quality control before training, and validate on tumour proteomics (CPTAC).
+Update the paths at the top of the notebook (`pilot_root`, `t2p_root`, `mech_root`) to your local copies before running it.
