@@ -39,23 +39,32 @@
 
 ## Workflow
 
-| Step | Process | Description |
-|:---:|---|---|
-| **01** | [**GATention Model**](../../tree/GATention-Model) | Data profiling (Sanger RNA-seq, proteomics, DepMap 23Q4), gated GATv2 network learning and validation, Leiden module selection, module attention, and the final GATention predictor on 8,294 proteins. |
-| **02** | [**Benchmark**](../../tree/Benchmark) | Comparison with T2Pdecoder (paper) and T2Pdecoder mechanism-study models M0–M6 on the same data, splits and metrics, including 8 extra held-out-tissue splits. |
-| **03** | [**Biological Finding**](../../tree/Biological-Finding) | Which network modules help or hurt protein prediction, why some proteins fail, and reverse attention tracing of errors from protein to module, gene and GAT neighbour. |
+| Step | Process | Notebook | Description |
+|:---:|---|---|---|
+| **01** | [**GATention Model**](../../tree/GATention-Model) | [`trans2prot_eda.ipynb`](trans2prot_eda.ipynb) | Data profiling (Sanger RNA-seq, proteomics, DepMap 23Q4), gated GATv2 network learning and validation, Leiden module selection, module attention, and the final GATention predictor on 8,294 proteins. |
+| **02** | [**Benchmark**](../../tree/Benchmark) | [`trans2prot_benchmark_pilot.ipynb`](trans2prot_benchmark_pilot.ipynb) | Comparison with T2Pdecoder (paper) and the T2Pdecoder mechanism-study models M0–M6 on the same data, splits and metrics, including 8 extra held-out-tissue splits. |
+| **03** | [**Biological Finding**](../../tree/Biological-Finding) | [`reason_finding.ipynb`](reason_finding.ipynb) | Which network modules help or hurt protein prediction, why some proteins fail, and reverse attention tracing of errors from protein to module, gene and GAT neighbour. |
+
+The step links open the branch with the detailed explanation of each step. The notebook links open the notebook (with all outputs) directly from `main`.
 
 ## Repository Layout
 
-Each branch holds the notebook, result tables and figures of its step, plus a detailed README. The `main` branch holds the shared network files used by all three steps.
+`main` holds all three notebooks with their results and figures. Each step branch holds the same files for its own step, plus a detailed README.
 
-| File | Description |
-|---|---|
-| `gat_grn_model.pt` | Trained gated GATv2 weights and input preprocessing statistics |
-| `gat_grn_edges.tsv` | Selected GAT network edges (119,415) with edge scores |
-| `gat_grn_modules.tsv` | Leiden module assignment of the 36,359 graph genes |
-| `notebook_tvt_protein_split.tsv` | Fixed Train / Validation / Test cell-line split of the proteomics data |
-| `requirements.txt` | Python packages used |
+| File | Step | Description |
+|---|---|---|
+| [`trans2prot_eda.ipynb`](trans2prot_eda.ipynb) | 01 | EDA, GAT network, Leiden modules, GATention |
+| [`trans2prot_benchmark_pilot.ipynb`](trans2prot_benchmark_pilot.ipynb) | 02 | Benchmark against T2Pdecoder and M0–M6 |
+| [`reason_finding.ipynb`](reason_finding.ipynb) | 03 | Module-level analysis of prediction failures |
+| `gat_grn_model.pt` | 01 → 02, 03 | Trained gated GATv2 weights and preprocessing statistics |
+| `gat_grn_edges.tsv` | 01 → 02, 03 | GAT network edges (119,415) with edge scores |
+| `gat_grn_modules.tsv` | 01 → 02, 03 | Leiden module assignment of the 36,359 graph genes |
+| `notebook_tvt_protein_split.tsv` | 01 → 02, 03 | Fixed Train / Validation / Test cell-line split of the proteomics data |
+| `gat_grn_resolution*.tsv`, `original_gat_grn_modules_20261126.tsv`, `*_cell_line_heatmap.*.tsv` | 01 | Resolution sweep and validation, earlier modules, heatmap IDs |
+| `benchmark_pilot_*.tsv` | 02 | Benchmark metrics, overall and per protein |
+| `reason_finding_*.tsv` | 03 | Protein, module, cell-line, linear-effect and Enrichr tables |
+| `figures/` | all | Figures used in the READMEs |
+| `requirements.txt` | all | Python packages used |
 
 ## Data
 
