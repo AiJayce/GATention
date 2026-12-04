@@ -1,0 +1,6 @@
+*.npz
+cptac_*
+CPTAC_*
+.ipynb_checkpoints/
+__pycache__/
+data/
