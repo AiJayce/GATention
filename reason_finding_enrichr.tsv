@@ -1,0 +1,530 @@
+module	library	term	adj_p	overlap
+module 308	GO_Biological_Process_2023	NLS-bearing Protein Import Into Nucleus (GO:0006607)	0.1112612957362122	1
+module 308	GO_Biological_Process_2023	Import Into Nucleus (GO:0051170)	0.1342320641127382	1
+module 308	GO_Biological_Process_2023	Protein Import Into Nucleus (GO:0006606)	0.1342320641127382	1
+module 308	GO_Biological_Process_2023	Establishment Of Protein Localization To Organelle (GO:0072594)	0.1342320641127382	1
+module 308	GO_Biological_Process_2023	Protein Localization To Nucleus (GO:0034504)	0.1512069359701963	1
+module 308	Reactome_2022	NS1 Mediated Effects On Host Pathways R-HSA-168276	0.3498927361842595	1
+module 308	Reactome_2022	ISG15 Antiviral Mechanism R-HSA-1169408	0.3498927361842595	1
+module 308	Reactome_2022	Antiviral Mechanism By IFN-stimulated Genes R-HSA-1169410	0.3498927361842595	1
+module 308	Reactome_2022	Influenza Infection R-HSA-168255	0.4763101726277627	1
+module 308	Reactome_2022	Interferon Signaling R-HSA-913531	0.4763101726277627	1
+module 180	GO_Biological_Process_2023	Modification-Dependent Protein Catabolic Process (GO:0019941)	0.2907597572480883	2
+module 180	GO_Biological_Process_2023	Ubiquitin-Dependent Protein Catabolic Process (GO:0006511)	0.3687749178193279	2
+module 180	Reactome_2022	CHL1 Interactions R-HSA-447041	0.2796166815330655	1
+module 180	Reactome_2022	L1CAM Interactions R-HSA-373760	0.8957354276624839	1
+module 180	Reactome_2022	Expression And Translocation Of Olfactory Receptors R-HSA-9752946	0.8957354276624839	2
+module 180	Reactome_2022	Olfactory Signaling Pathway R-HSA-381753	0.8957354276624839	2
+module 180	Reactome_2022	Keratinization R-HSA-6805567	0.8957354276624839	1
+module 109	GO_Biological_Process_2023	Negative Regulation Of ERK1 And ERK2 Cascade (GO:0070373)	0.0003241595266021	6
+module 109	GO_Biological_Process_2023	Negative Regulation Of Wnt Signaling Pathway (GO:0030178)	0.0007972946024739	8
+module 109	GO_Biological_Process_2023	Negative Regulation Of MAPK Cascade (GO:0043409)	0.0008586587430393	7
+module 109	GO_Biological_Process_2023	Negative Regulation Of Canonical Wnt Signaling Pathway (GO:0090090)	0.0011140474466074	7
+module 109	GO_Biological_Process_2023	Negative Regulation Of Peptidyl-Threonine Phosphorylation (GO:0010801)	0.0099766815403335	3
+module 109	Reactome_2022	Repression Of WNT Target Genes R-HSA-4641265	0.000405428294416	4
+module 109	Reactome_2022	Binding Of TCF/LEF:CTNNB1 To Target Gene Promoters R-HSA-4411364	0.0015812008740086	3
+module 109	Reactome_2022	RAC2 GTPase Cycle R-HSA-9013404	0.0015812008740086	6
+module 109	Reactome_2022	RAC3 GTPase Cycle R-HSA-9013423	0.0017389288436911	6
+module 109	Reactome_2022	Signal Transduction R-HSA-162582	0.0024110031283588	31
+module 240	GO_Biological_Process_2023	Hemostasis (GO:0007599)	0.3379362430234132	1
+module 240	GO_Biological_Process_2023	Epoxygenase P450 Pathway (GO:0019373)	0.3379362430234132	1
+module 240	GO_Biological_Process_2023	Positive Regulation Of Cytokinesis (GO:0032467)	0.3379362430234132	1
+module 240	GO_Biological_Process_2023	Positive Regulation Of Cell Division (GO:0051781)	0.3379362430234132	1
+module 240	GO_Biological_Process_2023	Chloride Transmembrane Transport (GO:1902476)	0.3379362430234132	1
+module 240	Reactome_2022	Defective Factor VIII Causes Hemophilia A R-HSA-9662001	0.1766972188666012	1
+module 240	Reactome_2022	Olfactory Signaling Pathway R-HSA-381753	0.1766972188666012	4
+module 240	Reactome_2022	GP1b-IX-V Activation Signaling R-HSA-430116	0.1766972188666012	1
+module 240	Reactome_2022	CYP2E1 Reactions R-HSA-211999	0.1766972188666012	1
+module 240	Reactome_2022	Platelet Adhesion To Exposed Collagen R-HSA-75892	0.1766972188666012	1
+module 321	GO_Biological_Process_2023	Cilium Movement Involved In Cell Motility (GO:0060294)	0.0467012014154987	1
+module 321	GO_Biological_Process_2023	Cilium-Dependent Cell Motility (GO:0060285)	0.0581670942880224	1
+module 321	GO_Biological_Process_2023	Cilium Movement (GO:0003341)	0.1130681800278276	1
+module 321	GO_Biological_Process_2023	Cilium Organization (GO:0044782)	0.2446454378229273	1
+module 321	GO_Biological_Process_2023	Cilium Assembly (GO:0060271)	0.2446454378229273	1
+module 188	GO_Biological_Process_2023	Protein Homotetramerization (GO:0051289)	0.2626831692755671	2
+module 188	GO_Biological_Process_2023	Monoterpenoid Metabolic Process (GO:0016098)	0.2626831692755671	1
+module 188	GO_Biological_Process_2023	Positive Regulation Of Protein Localization To Cilium (GO:1903566)	0.2626831692755671	1
+module 188	GO_Biological_Process_2023	Purine Ribonucleoside Metabolic Process (GO:0046128)	0.2626831692755671	1
+module 188	GO_Biological_Process_2023	Lipid Hydroxylation (GO:0002933)	0.2626831692755671	1
+module 188	Reactome_2022	Sodium-coupled Sulphate, Di- And Tri-Carboxylate Transporters R-HSA-433137	0.3585422944635651	1
+module 188	Reactome_2022	Biosynthesis Of Maresin-Like SPMs R-HSA-9027307	0.3585422944635651	1
+module 188	Reactome_2022	ChREBP Activates Metabolic Gene Expression R-HSA-163765	0.3585422944635651	1
+module 188	Reactome_2022	Biosynthesis Of Maresins R-HSA-9018682	0.3585422944635651	1
+module 188	Reactome_2022	Metabolism Of Ingested SeMet, Sec, MeSec Into H2Se R-HSA-2408508	0.3585422944635651	1
+module 48	GO_Biological_Process_2023	Attachment Of GPI Anchor To Protein (GO:0016255)	0.3003976348168934	2
+module 48	GO_Biological_Process_2023	IRE1-mediated Unfolded Protein Response (GO:0036498)	0.3003976348168934	2
+module 48	GO_Biological_Process_2023	Anterograde Dendritic Transport (GO:0098937)	0.3003976348168934	2
+module 48	GO_Biological_Process_2023	Positive Regulation Of Receptor Catabolic Process (GO:2000646)	0.3003976348168934	2
+module 48	GO_Biological_Process_2023	RNA Biosynthetic Process (GO:0032774)	0.3157291850211908	3
+module 48	Reactome_2022	Molybdenum Cofactor Biosynthesis R-HSA-947581	0.404025642573776	2
+module 48	Reactome_2022	Attachment Of GPI Anchor To uPAR R-HSA-162791	0.404025642573776	2
+module 48	Reactome_2022	Beta-oxidation Of pristanoyl-CoA R-HSA-389887	0.404025642573776	2
+module 48	Reactome_2022	Signaling By FGFR4 In Disease R-HSA-5655291	0.404025642573776	2
+module 48	Reactome_2022	Synthesis Of Bile Acids And Bile Salts R-HSA-192105	0.404025642573776	3
+module 333	GO_Biological_Process_2023	Macrophage Differentiation (GO:0030225)	0.0339011820571276	1
+module 333	GO_Biological_Process_2023	Extrinsic Apoptotic Signaling Pathway Via Death Domain Receptors (GO:0008625)	0.0339011820571276	1
+module 333	GO_Biological_Process_2023	Extrinsic Apoptotic Signaling Pathway (GO:0097191)	0.0339011820571276	1
+module 333	GO_Biological_Process_2023	Activation Of Cysteine-Type Endopeptidase Activity Involved In Apoptotic Process (GO:0006919)	0.0339011820571276	1
+module 333	GO_Biological_Process_2023	Myeloid Leukocyte Differentiation (GO:0002573)	0.0339011820571276	1
+module 333	Reactome_2022	FasL/ CD95L Signaling R-HSA-75157	0.0090916583868426	1
+module 333	Reactome_2022	TRAIL Signaling R-HSA-75158	0.0090916583868426	1
+module 333	Reactome_2022	TP53 Regulates Transcription Of Caspase Activators And Caspases R-HSA-6803207	0.0090916583868426	1
+module 333	Reactome_2022	NF-kB Activation Thru FADD/RIP-1 Pathway Mediated By Caspase-8 And -10 R-HSA-933543	0.0090916583868426	1
+module 333	Reactome_2022	TP53 Regulates Transcription Of Cell Death Genes R-HSA-5633008	0.024560376862543	1
+module 198	GO_Biological_Process_2023	Retinal Rod Cell Differentiation (GO:0060221)	0.288607468077603	1
+module 198	GO_Biological_Process_2023	Lipid Hydroxylation (GO:0002933)	0.288607468077603	1
+module 198	GO_Biological_Process_2023	Fatty Acid Biosynthetic Process (GO:0006633)	0.288607468077603	2
+module 198	GO_Biological_Process_2023	Natural Killer Cell Differentiation (GO:0001779)	0.288607468077603	1
+module 198	GO_Biological_Process_2023	Omega-Hydroxylase P450 Pathway (GO:0097267)	0.288607468077603	1
+module 198	Reactome_2022	Expression And Translocation Of Olfactory Receptors R-HSA-9752946	2.322481456199005e-06	11
+module 198	Reactome_2022	Olfactory Signaling Pathway R-HSA-381753	2.322481456199005e-06	11
+module 198	Reactome_2022	Sensory Perception R-HSA-9709957	0.0001033336689829	11
+module 198	Reactome_2022	Beta Oxidation Of butanoyl-CoA To acetyl-CoA R-HSA-77352	0.1538050770857615	1
+module 198	Reactome_2022	Biosynthesis Of Maresin-Like SPMs R-HSA-9027307	0.1538050770857615	1
+module 28	GO_Biological_Process_2023	Cytoplasmic Microtubule Organization (GO:0031122)	0.0209058663947397	6
+module 28	GO_Biological_Process_2023	Melanosome Localization (GO:0032400)	0.0266292389098828	4
+module 28	GO_Biological_Process_2023	Spindle Assembly (GO:0051225)	0.1340915104583961	6
+module 28	GO_Biological_Process_2023	Pigment Granule Transport (GO:0051904)	0.1417811835669854	3
+module 28	GO_Biological_Process_2023	Melanosome Transport (GO:0032402)	0.1417811835669854	3
+module 28	Reactome_2022	SARS-CoV-2 Modulates Autophagy R-HSA-9754560	0.071355999532627	3
+module 28	Reactome_2022	Antigen Processing: Ubiquitination And Proteasome Degradation R-HSA-983168	0.071355999532627	12
+module 28	Reactome_2022	Class I MHC Mediated Antigen Processing And Presentation R-HSA-983169	0.0907921675878159	13
+module 28	Reactome_2022	Myogenesis R-HSA-525793	0.4210836254750271	3
+module 28	Reactome_2022	Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948	0.4210836254750271	3
+module 60	GO_Biological_Process_2023	Intermediate Filament Organization (GO:0045109)	0.1739666225660794	5
+module 60	GO_Biological_Process_2023	Regulation Of Lipid Storage (GO:0010883)	0.1795703591090777	3
+module 60	GO_Biological_Process_2023	Positive Regulation Of Cholesterol Efflux (GO:0010875)	0.1795703591090777	3
+module 60	GO_Biological_Process_2023	Negative Regulation Of Nitric Oxide Biosynthetic Process (GO:0045019)	0.1795703591090777	2
+module 60	GO_Biological_Process_2023	Negative Regulation Of Nitric Oxide Metabolic Process (GO:1904406)	0.1795703591090777	2
+module 60	Reactome_2022	MET Activates PTK2 Signaling R-HSA-8874081	0.0961366261058435	3
+module 60	Reactome_2022	Laminin Interactions R-HSA-3000157	0.1057707601891637	3
+module 60	Reactome_2022	Anchoring Fibril Formation R-HSA-2214320	0.1086879998383181	2
+module 60	Reactome_2022	MET Promotes Cell Motility R-HSA-8875878	0.1086879998383181	3
+module 60	Reactome_2022	Type I Hemidesmosome Assembly R-HSA-446107	0.1373386013889392	2
+module 216	GO_Biological_Process_2023	Positive Regulation Of Pyruvate Dehydrogenase Activity (GO:1904184)	0.1213332646492514	1
+module 216	GO_Biological_Process_2023	Female Gonad Development (GO:0008585)	0.1213332646492514	1
+module 216	GO_Biological_Process_2023	Regulation Of Pyruvate Dehydrogenase Activity (GO:1904182)	0.1213332646492514	1
+module 216	GO_Biological_Process_2023	Development Of Primary Female Sexual Characteristics (GO:0046545)	0.1213332646492514	1
+module 216	GO_Biological_Process_2023	Lymphatic Endothelial Cell Differentiation (GO:0060836)	0.1213332646492514	1
+module 216	Reactome_2022	Activation Of TFAP2 (AP-2) Family Of Transcription Factors R-HSA-8866907	0.4980580810017009	1
+module 216	Reactome_2022	Activated NOTCH1 Transmits Signal To Nucleus R-HSA-2122948	0.4980580810017009	1
+module 216	Reactome_2022	Transcriptional Regulation By AP-2 (TFAP2) Family Of Transcription Factors R-HSA-8864260	0.4980580810017009	1
+module 216	Reactome_2022	Signaling By NOTCH1 R-HSA-1980143	0.5143665363036304	1
+module 216	Reactome_2022	Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340	0.5143665363036304	1
+module 137	GO_Biological_Process_2023	Positive Regulation Of Cell Communication (GO:0010647)	0.3123545951854841	2
+module 137	GO_Biological_Process_2023	Positive Regulation Of Signaling (GO:0023056)	0.3123545951854841	2
+module 137	GO_Biological_Process_2023	Epithelial Tube Formation (GO:0072175)	0.3123545951854841	1
+module 137	GO_Biological_Process_2023	Positive Regulation Of Animal Organ Morphogenesis (GO:0110110)	0.3123545951854841	1
+module 137	GO_Biological_Process_2023	Ear Development (GO:0043583)	0.3123545951854841	1
+module 137	Reactome_2022	Acyl Chain Remodeling Of DAG And TAG R-HSA-1482883	0.8769298458976023	1
+module 137	Reactome_2022	LGI-ADAM Interactions R-HSA-5682910	0.8769298458976023	1
+module 137	Reactome_2022	Sphingolipid De Novo Biosynthesis R-HSA-1660661	0.9999790565439376	1
+module 137	Reactome_2022	Sphingolipid Metabolism R-HSA-428157	0.9999790565439376	1
+module 137	Reactome_2022	RUNX1 Regulates Transcription Of Genes Involved In Differentiation Of HSCs R-HSA-8939236	0.9999790565439376	1
+module 284	GO_Biological_Process_2023	ATP Synthesis Coupled Electron Transport (GO:0042773)	0.0970839660637646	1
+module 284	GO_Biological_Process_2023	Respiratory Electron Transport Chain (GO:0022904)	0.0970839660637646	1
+module 284	GO_Biological_Process_2023	Mitochondrial Electron Transport, Cytochrome C To Oxygen (GO:0006123)	0.0970839660637646	1
+module 284	GO_Biological_Process_2023	NLS-bearing Protein Import Into Nucleus (GO:0006607)	0.0970839660637646	1
+module 284	GO_Biological_Process_2023	Negative Regulation Of Execution Phase Of Apoptosis (GO:1900118)	0.0970839660637646	1
+module 284	Reactome_2022	Intra-Golgi Traffic R-HSA-6811438	0.3210403884431325	1
+module 284	Reactome_2022	Retrograde Transport At Trans-Golgi-Network R-HSA-6811440	0.3210403884431325	1
+module 284	Reactome_2022	RAB GEFs Exchange GTP For GDP On RABs R-HSA-8876198	0.3802483627151376	1
+module 284	Reactome_2022	Rab Regulation Of Trafficking R-HSA-9007101	0.3802483627151376	1
+module 284	Reactome_2022	Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442	0.4271561242186221	1
+module 324	GO_Biological_Process_2023	Glycine Metabolic Process (GO:0006544)	0.0071898173324352	1
+module 324	GO_Biological_Process_2023	Serine Family Amino Acid Catabolic Process (GO:0009071)	0.0071898173324352	1
+module 324	GO_Biological_Process_2023	Response To Fatty Acid (GO:0070542)	0.0101013496084055	1
+module 324	GO_Biological_Process_2023	Response To Organic Cyclic Compound (GO:0014070)	0.0229696971452446	1
+module 324	Reactome_2022	Glyoxylate Metabolism And Glycine Degradation R-HSA-389661	0.0370049071287334	1
+module 324	Reactome_2022	Metabolism Of Amino Acids And Derivatives R-HSA-71291	0.2050160439567298	1
+module 324	Reactome_2022	Metabolism R-HSA-1430728	0.5788851992194959	1
+module 105	GO_Biological_Process_2023	Positive Regulation Of Skeletal Muscle Fiber Development (GO:0048743)	0.0375553832912993	2
+module 105	GO_Biological_Process_2023	Regulation Of Skeletal Muscle Fiber Development (GO:0048742)	0.0375553832912993	2
+module 105	GO_Biological_Process_2023	Muscle Cell Fate Commitment (GO:0042693)	0.0375553832912993	2
+module 105	GO_Biological_Process_2023	Positive Regulation Of Skeletal Muscle Tissue Development (GO:0048643)	0.0375553832912993	2
+module 105	GO_Biological_Process_2023	Positive Regulation Of Striated Muscle Cell Differentiation (GO:0051155)	0.2359155710911753	2
+module 105	Reactome_2022	Myogenesis R-HSA-525793	0.4602460399712683	2
+module 105	Reactome_2022	FGFR1b Ligand Binding And Activation R-HSA-190370	0.4602460399712683	1
+module 105	Reactome_2022	Regulation Of Gene Expression In Early Pancreatic Precursor Cells R-HSA-210747	0.4602460399712683	1
+module 105	Reactome_2022	FGFR2b Ligand Binding And Activation R-HSA-190377	0.4602460399712683	1
+module 105	Reactome_2022	FGFRL1 Modulation Of FGFR1 Signaling R-HSA-5658623	0.4602460399712683	1
+module 61	GO_Biological_Process_2023	Regulation Of Intracellular Protein Transport (GO:0033157)	0.1241617938348132	4
+module 61	GO_Biological_Process_2023	Copper Ion Import (GO:0015677)	0.1241617938348132	2
+module 61	GO_Biological_Process_2023	Wound Healing, Spreading Of Cells (GO:0044319)	0.1241617938348132	3
+module 61	GO_Biological_Process_2023	Aromatic Compound Catabolic Process (GO:0019439)	0.1241617938348132	2
+module 61	GO_Biological_Process_2023	Negative Regulation Of Complement Activation, Classical Pathway (GO:0045959)	0.1241617938348132	2
+module 61	Reactome_2022	Interleukin-36 Pathway R-HSA-9014826	0.0037653397668036	3
+module 61	Reactome_2022	Defective GALNT12 Causes CRCS1 R-HSA-5083636	0.0243178181934373	3
+module 61	Reactome_2022	Defective GALNT3 Causes HFTC R-HSA-5083625	0.0243178181934373	3
+module 61	Reactome_2022	Defective C1GALT1C1 Causes TNPS R-HSA-5083632	0.0243178181934373	3
+module 61	Reactome_2022	Termination Of O-glycan Biosynthesis R-HSA-977068	0.0446093200877876	3
+module 246	GO_Biological_Process_2023	Intermediate Filament Organization (GO:0045109)	0.2321456024572382	2
+module 246	GO_Biological_Process_2023	Negative Regulation Of Lymphocyte Differentiation (GO:0045620)	0.2321456024572382	1
+module 246	GO_Biological_Process_2023	Defense Response To Gram-negative Bacterium (GO:0050829)	0.2321456024572382	2
+module 246	GO_Biological_Process_2023	Osteoblast Development (GO:0002076)	0.2321456024572382	1
+module 246	GO_Biological_Process_2023	Folic Acid Transport (GO:0015884)	0.2321456024572382	1
+module 246	Reactome_2022	Keratinization R-HSA-6805567	1.1593372027408222e-08	10
+module 246	Reactome_2022	Developmental Biology R-HSA-1266738	0.0152535134814182	10
+module 246	Reactome_2022	Expression And Translocation Of Olfactory Receptors R-HSA-9752946	0.2198513171856975	4
+module 246	Reactome_2022	Olfactory Signaling Pathway R-HSA-381753	0.2198513171856975	4
+module 246	Reactome_2022	Protein-protein Interactions At Synapses R-HSA-6794362	0.2198513171856975	2
+module 120	GO_Biological_Process_2023	Cytoplasmic Translation (GO:0002181)	6.196612112467671e-128	63
+module 120	GO_Biological_Process_2023	Macromolecule Biosynthetic Process (GO:0009059)	1.6312436119312294e-107	65
+module 120	GO_Biological_Process_2023	Peptide Biosynthetic Process (GO:0043043)	2.2741652776623903e-105	62
+module 120	GO_Biological_Process_2023	Translation (GO:0006412)	7.881584867997979e-102	66
+module 120	GO_Biological_Process_2023	Gene Expression (GO:0010467)	7.568160237813276e-88	63
+module 120	Reactome_2022	Eukaryotic Translation Elongation R-HSA-156842	2.476294145546374e-129	63
+module 120	Reactome_2022	Peptide Chain Elongation R-HSA-156902	1.1682715161144464e-125	61
+module 120	Reactome_2022	Formation Of A Pool Of Free 40S Subunits R-HSA-72689	4.406697693009628e-123	62
+module 120	Reactome_2022	L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827	3.0810012154699325e-119	62
+module 120	Reactome_2022	GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706	5.705345814704583e-119	62
+module 88	GO_Biological_Process_2023	Positive Regulation Of Cyclase Activity (GO:0031281)	0.355104002312938	2
+module 88	GO_Biological_Process_2023	Positive Regulation Of Lyase Activity (GO:0051349)	0.355104002312938	2
+module 88	GO_Biological_Process_2023	Regulation Of Cell-Cell Adhesion (GO:0022407)	0.355104002312938	2
+module 88	GO_Biological_Process_2023	Regulation Of Glutamate Receptor Signaling Pathway (GO:1900449)	0.355104002312938	1
+module 88	GO_Biological_Process_2023	Regulation Of Guanylate Cyclase Activity (GO:0031282)	0.355104002312938	1
+module 88	Reactome_2022	Butyrophilin (BTN) Family Interactions R-HSA-8851680	0.2244245121440038	2
+module 88	Reactome_2022	RA Biosynthesis Pathway R-HSA-5365859	0.3769188567289709	2
+module 88	Reactome_2022	Signaling By Retinoic Acid R-HSA-5362517	0.6263597162293791	2
+module 88	Reactome_2022	Dopamine Receptors R-HSA-390651	0.6263597162293791	1
+module 88	Reactome_2022	Vitamins R-HSA-211916	0.6263597162293791	1
+module 95	GO_Biological_Process_2023	Epidermis Development (GO:0008544)	8.953988787458545e-14	14
+module 95	GO_Biological_Process_2023	Keratinocyte Differentiation (GO:0030216)	8.297738180777647e-10	9
+module 95	GO_Biological_Process_2023	Epidermal Cell Differentiation (GO:0009913)	6.176124201305682e-09	9
+module 95	GO_Biological_Process_2023	Skin Development (GO:0043588)	3.974280656235149e-08	9
+module 95	GO_Biological_Process_2023	Intermediate Filament Organization (GO:0045109)	1.628402471250584e-05	7
+module 95	Reactome_2022	Formation Of Cornified Envelope R-HSA-6809371	3.940944259871237e-63	38
+module 95	Reactome_2022	Keratinization R-HSA-6805567	4.030165517487297e-57	46
+module 95	Reactome_2022	Developmental Biology R-HSA-1266738	3.1600956096269285e-25	47
+module 95	Reactome_2022	Metal Sequestration By Antimicrobial Proteins R-HSA-6799990	6.524818501003447e-07	4
+module 95	Reactome_2022	Antimicrobial Peptides R-HSA-6803157	0.0005241889382908	6
+module 178	GO_Biological_Process_2023	Late Endosome To Vacuole Transport Via Multivesicular Body Sorting Pathway (GO:0032511)	0.0546189851759852	3
+module 178	GO_Biological_Process_2023	Regulation Of DNA Biosynthetic Process (GO:2000278)	0.0546189851759852	3
+module 178	GO_Biological_Process_2023	Protein Localization To Nucleolus (GO:1902570)	0.0546189851759852	2
+module 178	GO_Biological_Process_2023	Protein Localization To Chromosome (GO:0034502)	0.0546189851759852	3
+module 178	GO_Biological_Process_2023	Negative Regulation Of Toll-Like Receptor 4 Signaling Pathway (GO:0034144)	0.0546189851759852	2
+module 178	Reactome_2022	RNA Polymerase II Transcribes snRNA Genes R-HSA-6807505	0.2201113426137844	3
+module 178	Reactome_2022	DARPP-32 Events R-HSA-180024	0.2201113426137844	2
+module 178	Reactome_2022	Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273	0.2201113426137844	2
+module 178	Reactome_2022	Budding And Maturation Of HIV Virion R-HSA-162588	0.2201113426137844	2
+module 178	Reactome_2022	Negative Regulation Of FGFR3 Signaling R-HSA-5654732	0.2201113426137844	2
+module 256	GO_Biological_Process_2023	Golgi To Plasma Membrane Protein Transport (GO:0043001)	0.3770051745869775	1
+module 256	GO_Biological_Process_2023	Establishment Of Protein Localization To Plasma Membrane (GO:0061951)	0.3770051745869775	1
+module 256	GO_Biological_Process_2023	Golgi To Plasma Membrane Transport (GO:0006893)	0.3770051745869775	1
+module 256	GO_Biological_Process_2023	Protein Transport (GO:0015031)	0.9977619818425312	1
+module 256	GO_Biological_Process_2023	Negative Regulation Of Programmed Cell Death (GO:0043069)	0.9977619818425312	1
+module 256	Reactome_2022	Release Of Hh-Np From Secreting Cell R-HSA-5362798	0.1354656735478252	1
+module 256	Reactome_2022	Keratinization R-HSA-6805567	0.3343781625833458	2
+module 256	Reactome_2022	Hedgehog Ligand Biogenesis R-HSA-5358346	0.3343781625833458	1
+module 256	Reactome_2022	Signaling By Hedgehog R-HSA-5358351	0.4809527250648749	1
+module 256	Reactome_2022	Developmental Biology R-HSA-1266738	0.9814066939812774	2
+module 17	GO_Biological_Process_2023	Epidermis Development (GO:0008544)	1.3409041462998424e-10	15
+module 17	GO_Biological_Process_2023	Intermediate Filament Organization (GO:0045109)	1.9525624550063565e-08	12
+module 17	GO_Biological_Process_2023	Keratinocyte Proliferation (GO:0043616)	0.0119593637326709	3
+module 17	GO_Biological_Process_2023	Negative Regulation Of Endopeptidase Activity (GO:0010951)	0.0342874803450291	6
+module 17	GO_Biological_Process_2023	Skin Development (GO:0043588)	0.0342874803450291	6
+module 17	Reactome_2022	Keratinization R-HSA-6805567	6.339101707242875e-11	21
+module 17	Reactome_2022	Formation Of Cornified Envelope R-HSA-6809371	6.30667732741456e-05	9
+module 17	Reactome_2022	Gap Junction Assembly R-HSA-190861	0.0001407968450568	5
+module 17	Reactome_2022	Gap Junction Trafficking R-HSA-190828	0.001172436656282	5
+module 17	Reactome_2022	Gap Junction Trafficking And Regulation R-HSA-157858	0.0013966302363722	5
+module 1	GO_Biological_Process_2023	Male Meiosis I (GO:0007141)	0.9665843310090618	2
+module 1	GO_Biological_Process_2023	Urea Cycle (GO:0000050)	0.9665843310090618	1
+module 1	GO_Biological_Process_2023	L-ornithine Transmembrane Transport (GO:1903352)	0.9665843310090618	1
+module 1	GO_Biological_Process_2023	Regulation Of Tetrapyrrole Biosynthetic Process (GO:1901463)	0.9665843310090618	1
+module 1	GO_Biological_Process_2023	Meiosis I (GO:0007127)	0.9665843310090618	2
+module 1	Reactome_2022	CDC6 Association With ORC:origin Complex R-HSA-68689	0.999996019125664	1
+module 1	Reactome_2022	Axonal Growth Inhibition (RHOA Activation) R-HSA-193634	0.999996019125664	1
+module 1	Reactome_2022	p75NTR Regulates Axonogenesis R-HSA-193697	0.999996019125664	1
+module 1	Reactome_2022	E2F-enabled Inhibition Of Pre-Replication Complex Formation R-HSA-113507	0.999996019125664	1
+module 1	Reactome_2022	Urea Cycle R-HSA-70635	0.999996019125664	1
+module 2	GO_Biological_Process_2023	Cellular Response To Heat (GO:0034605)	0.9999960273611262	4
+module 2	GO_Biological_Process_2023	Glutamate Catabolic Process (GO:0006538)	0.9999960273611262	1
+module 2	GO_Biological_Process_2023	Regulation Of Tetrapyrrole Biosynthetic Process (GO:1901463)	0.9999960273611262	1
+module 2	GO_Biological_Process_2023	Positive Regulation Of Cilium Movement (GO:0003353)	0.9999960273611262	1
+module 2	GO_Biological_Process_2023	Positive Regulation Of Cilium-Dependent Cell Motility (GO:2000155)	0.9999960273611262	1
+module 2	Reactome_2022	Glutamate And Glutamine Metabolism R-HSA-8964539	0.9999960273288918	1
+module 2	Reactome_2022	Pentose Phosphate Pathway R-HSA-71336	0.9999960273288918	1
+module 2	Reactome_2022	Recycling Pathway Of L1 R-HSA-437239	0.9999960273288918	1
+module 2	Reactome_2022	TNFs Bind Their Physiological Receptors R-HSA-5669034	0.9999960273288918	1
+module 2	Reactome_2022	Gluconeogenesis R-HSA-70263	0.9999960273288918	1
+module 3	GO_Biological_Process_2023	Tight Junction Assembly (GO:0120192)	1.3279727232939088e-05	11
+module 3	GO_Biological_Process_2023	Bicellular Tight Junction Assembly (GO:0070830)	0.0037064300350302	8
+module 3	GO_Biological_Process_2023	Protein Localization To Cell-Cell Junction (GO:0150105)	0.004923865836859	5
+module 3	GO_Biological_Process_2023	Apical Junction Assembly (GO:0043297)	0.0054137403677604	8
+module 3	GO_Biological_Process_2023	Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway (GO:0007169)	0.0066780114168342	18
+module 3	Reactome_2022	Tight Junction Interactions R-HSA-420029	0.0084436095237691	6
+module 3	Reactome_2022	Cell-cell Junction Organization R-HSA-421270	0.0084436095237691	8
+module 3	Reactome_2022	Signaling By MST1 R-HSA-8852405	0.0143594639741089	3
+module 3	Reactome_2022	Cell-Cell Communication R-HSA-1500931	0.0232717932081993	10
+module 3	Reactome_2022	Cell Junction Organization R-HSA-446728	0.039093436281443	8
+module 4	GO_Biological_Process_2023	Modulation Of Chemical Synaptic Transmission (GO:0050804)	1.816241161825838e-14	24
+module 4	GO_Biological_Process_2023	Chemical Synaptic Transmission (GO:0007268)	1.074963582959202e-11	30
+module 4	GO_Biological_Process_2023	Anterograde Trans-Synaptic Signaling (GO:0098916)	1.3177054935006694e-07	21
+module 4	GO_Biological_Process_2023	Neurotransmitter Secretion (GO:0007269)	1.3177054935006694e-07	11
+module 4	GO_Biological_Process_2023	Potassium Ion Transmembrane Transport (GO:0071805)	3.49797733173327e-07	17
+module 4	Reactome_2022	Neuronal System R-HSA-112316	2.542828508946128e-22	48
+module 4	Reactome_2022	Potassium Channels R-HSA-1296071	1.4705327296675009e-12	20
+module 4	Reactome_2022	Transmission Across Chemical Synapses R-HSA-112315	2.268736124424114e-09	25
+module 4	Reactome_2022	Voltage Gated Potassium Channels R-HSA-1296072	4.5286298583316566e-08	11
+module 4	Reactome_2022	Regulation Of Insulin Secretion R-HSA-422356	2.447249250052203e-06	12
+module 5	GO_Biological_Process_2023	Monoacylglycerol Catabolic Process (GO:0052651)	0.9999960005341522	1
+module 5	GO_Biological_Process_2023	Modification-Dependent Macromolecule Catabolic Process (GO:0043632)	0.9999960005341522	1
+module 5	GO_Biological_Process_2023	Mitochondrial Respirasome Assembly (GO:0097250)	0.9999960005341522	1
+module 5	GO_Biological_Process_2023	Signal Peptide Processing (GO:0006465)	0.9999960005341522	1
+module 5	GO_Biological_Process_2023	Monoacylglycerol Metabolic Process (GO:0046462)	0.9999960005341522	1
+module 5	Reactome_2022	APOBEC3G Mediated Resistance To HIV-1 R-HSA-180689	0.9999959767548032	1
+module 5	Reactome_2022	2-LTR Circle Formation R-HSA-164843	0.9999959767548032	1
+module 5	Reactome_2022	Integration Of Provirus R-HSA-162592	0.9999959767548032	1
+module 5	Reactome_2022	Early Phase Of HIV Life Cycle R-HSA-162594	0.9999959767548032	1
+module 5	Reactome_2022	Formation Of Senescence-Associated Heterochromatin Foci (SAHF) R-HSA-2559584	0.9999959767548032	1
+module 78	GO_Biological_Process_2023	Regulation Of Hair Cycle (GO:0042634)	0.3298459085953549	2
+module 78	GO_Biological_Process_2023	Regulation Of mRNA Processing (GO:0050684)	0.3298459085953549	3
+module 78	GO_Biological_Process_2023	RNA Splicing, Via Transesterification Reactions With Bulged Adenosine As Nucleophile (GO:0000377)	0.3298459085953549	6
+module 78	GO_Biological_Process_2023	Regulation Of DNA Metabolic Process (GO:0051052)	0.3298459085953549	5
+module 78	GO_Biological_Process_2023	Positive Regulation Of Histone Deacetylation (GO:0031065)	0.3298459085953549	2
+module 78	Reactome_2022	Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203	0.0350219552214537	9
+module 78	Reactome_2022	Metabolism Of RNA R-HSA-8953854	0.0934696763995971	14
+module 78	Reactome_2022	Deadenylation-dependent mRNA Decay R-HSA-429914	0.1121625844435765	4
+module 78	Reactome_2022	mRNA Splicing - Major Pathway R-HSA-72163	0.211592299332407	6
+module 78	Reactome_2022	mRNA Splicing R-HSA-72172	0.211592299332407	6
+module 59	GO_Biological_Process_2023	Positive Regulation Of Cell Migration (GO:0030335)	0.0045848037145023	11
+module 59	GO_Biological_Process_2023	Lymphocyte Migration (GO:0072676)	0.0045848037145023	5
+module 59	GO_Biological_Process_2023	Neutrophil Chemotaxis (GO:0030593)	0.0045848037145023	6
+module 59	GO_Biological_Process_2023	Granulocyte Chemotaxis (GO:0071621)	0.0045848037145023	6
+module 59	GO_Biological_Process_2023	Neutrophil Migration (GO:1990266)	0.0045848037145023	6
+module 59	Reactome_2022	Extracellular Matrix Organization R-HSA-1474244	0.0001333087221412	13
+module 59	Reactome_2022	Binding And Uptake Of Ligands By Scavenger Receptors R-HSA-2173782	0.0001333087221412	6
+module 59	Reactome_2022	Post-translational Protein Phosphorylation R-HSA-8957275	0.000221226298001	8
+module 59	Reactome_2022	Regulation Of IGF Transport And Uptake By IGFBPs R-HSA-381426	0.0005063397754294	8
+module 59	Reactome_2022	Scavenging By Class A Receptors R-HSA-3000480	0.0008336919770043	4
+module 21	GO_Biological_Process_2023	Regulation Of Cell Differentiation (GO:0045595)	0.1947760223200906	10
+module 21	GO_Biological_Process_2023	Regulation Of Gastrulation (GO:0010470)	0.2578984672452953	3
+module 21	GO_Biological_Process_2023	Glycoprotein Catabolic Process (GO:0006516)	0.2578984672452953	3
+module 21	GO_Biological_Process_2023	tRNA Methylation (GO:0030488)	0.2578984672452953	4
+module 21	GO_Biological_Process_2023	Regulation Of Embryonic Development (GO:0045995)	0.2578984672452953	5
+module 21	Reactome_2022	Asparagine N-linked Glycosylation R-HSA-446203	0.1282059585520876	12
+module 21	Reactome_2022	Post-translational Protein Modification R-HSA-597592	0.1282059585520876	32
+module 21	Reactome_2022	ER To Golgi Anterograde Transport R-HSA-199977	0.2030650536322184	7
+module 21	Reactome_2022	vRNP Assembly R-HSA-192905	0.2030650536322184	2
+module 21	Reactome_2022	Metabolism Of Proteins R-HSA-392499	0.2030650536322184	38
+module 11	GO_Biological_Process_2023	Zymogen Inhibition (GO:0097341)	0.9999955858442308	1
+module 11	GO_Biological_Process_2023	Adenosine To Inosine Editing (GO:0006382)	0.9999955858442308	1
+module 11	GO_Biological_Process_2023	Inhibition Of Cysteine-Type Endopeptidase Activity (GO:0097340)	0.9999955858442308	1
+module 11	GO_Biological_Process_2023	Taurine Metabolic Process (GO:0019530)	0.9999955858442308	1
+module 11	GO_Biological_Process_2023	Negative Regulation Of Circadian Rhythm (GO:0042754)	0.9999955858442308	1
+module 11	Reactome_2022	Orexin And Neuropeptides FF And QRFP Bind To Their Respective Receptors R-HSA-389397	0.999995723129645	1
+module 11	Reactome_2022	POU5F1 (OCT4), SOX2, NANOG Activate Genes Related To Proliferation R-HSA-2892247	0.999995723129645	1
+module 11	Reactome_2022	Synthesis Of PIPs At Golgi Membrane R-HSA-1660514	0.999995723129645	1
+module 11	Reactome_2022	Defective GALNT12 Causes CRCS1 R-HSA-5083636	0.999995723129645	1
+module 11	Reactome_2022	Defective GALNT3 Causes HFTC R-HSA-5083625	0.999995723129645	1
+module 20	GO_Biological_Process_2023	Mitotic Sister Chromatid Segregation (GO:0000070)	4.246135324590202e-35	34
+module 20	GO_Biological_Process_2023	DNA Metabolic Process (GO:0006259)	9.804917775016046e-30	42
+module 20	GO_Biological_Process_2023	Mitotic Spindle Organization (GO:0007052)	1.1635989531346908e-23	24
+module 20	GO_Biological_Process_2023	Microtubule Cytoskeleton Organization Involved In Mitosis (GO:1902850)	4.264411116196938e-23	21
+module 20	GO_Biological_Process_2023	DNA-templated DNA Replication (GO:0006261)	1.3653178347982154e-21	21
+module 20	Reactome_2022	Cell Cycle R-HSA-1640170	1.980732964943881e-102	116
+module 20	Reactome_2022	Cell Cycle, Mitotic R-HSA-69278	3.5131288375634006e-90	100
+module 20	Reactome_2022	Cell Cycle Checkpoints R-HSA-69620	9.323110583837476e-65	66
+module 20	Reactome_2022	Mitotic Prometaphase R-HSA-68877	1.0211154626748228e-50	50
+module 20	Reactome_2022	Resolution Of Sister Chromatid Cohesion R-HSA-2500257	1.166426401994373e-50	42
+module 16	GO_Biological_Process_2023	Detection Of Chemical Stimulus Involved In Sensory Perception Of Smell (GO:0050911)	3.290994238551809e-09	16
+module 16	GO_Biological_Process_2023	Detection Of Chemical Stimulus Involved In Sensory Perception (GO:0050907)	3.290994238551809e-09	16
+module 16	GO_Biological_Process_2023	Sensory Perception Of Smell (GO:0007608)	4.332756718775444e-07	17
+module 16	GO_Biological_Process_2023	Natural Killer Cell Activation (GO:0030101)	0.0310060209038456	5
+module 16	GO_Biological_Process_2023	Regulation Of Interleukin-12 Production (GO:0032655)	0.04103120236574	5
+module 16	Reactome_2022	Expression And Translocation Of Olfactory Receptors R-HSA-9752946	9.751059856837474e-07	21
+module 16	Reactome_2022	Olfactory Signaling Pathway R-HSA-381753	9.751059856837474e-07	21
+module 16	Reactome_2022	Sensory Perception R-HSA-9709957	0.0007074182598408	21
+module 16	Reactome_2022	TNFs Bind Their Physiological Receptors R-HSA-5669034	0.0008791945752304	5
+module 16	Reactome_2022	TNFR2 Non-Canonical NF-kB Pathway R-HSA-5668541	0.0061526544647776	7
+module 27	GO_Biological_Process_2023	Toll-Like Receptor Signaling Pathway (GO:0002224)	9.656170538528483e-07	8
+module 27	GO_Biological_Process_2023	B Cell Activation (GO:0042113)	2.648229291245684e-05	10
+module 27	GO_Biological_Process_2023	Regulation Of B Cell Proliferation (GO:0030888)	0.0001347936552674	7
+module 27	GO_Biological_Process_2023	B Cell Activation Involved In Immune Response (GO:0002312)	0.0001370152434602	5
+module 27	GO_Biological_Process_2023	Regulation Of Tumor Necrosis Factor Production (GO:0032680)	0.0002030944727851	10
+module 27	Reactome_2022	Immune System R-HSA-168256	6.551172645030443e-08	52
+module 27	Reactome_2022	Immunoregulatory Interactions Between A Lymphoid And A non-Lymphoid Cell R-HSA-198933	1.075492495160262e-05	11
+module 27	Reactome_2022	Interleukin-10 Signaling R-HSA-6783783	3.9366518777547534e-05	7
+module 27	Reactome_2022	Adaptive Immune System R-HSA-1280218	6.804975103298436e-05	24
+module 27	Reactome_2022	Innate Immune System R-HSA-168249	9.068589338900527e-05	29
+module 12	GO_Biological_Process_2023	Plasma Membrane Bounded Cell Projection Organization (GO:0120036)	0.0512039695148612	9
+module 12	GO_Biological_Process_2023	Regulation Of Neuron Projection Development (GO:0010975)	0.0512039695148612	10
+module 12	GO_Biological_Process_2023	Protein Localization To Cell Periphery (GO:1990778)	0.0512039695148612	9
+module 12	GO_Biological_Process_2023	Regulation Of Extrinsic Apoptotic Signaling Pathway (GO:2001236)	0.0512039695148612	6
+module 12	GO_Biological_Process_2023	Negative Regulation Of Peptidase Activity (GO:0010466)	0.0512039695148612	6
+module 12	Reactome_2022	Cell Junction Organization R-HSA-446728	0.0320992300599735	7
+module 12	Reactome_2022	Laminin Interactions R-HSA-3000157	0.0320992300599735	4
+module 12	Reactome_2022	Non-integrin membrane-ECM Interactions R-HSA-3000171	0.0320992300599735	5
+module 12	Reactome_2022	Cell-Cell Communication R-HSA-1500931	0.0320992300599735	8
+module 12	Reactome_2022	Signaling By VEGF R-HSA-194138	0.0533613373577603	7
+module 110	GO_Biological_Process_2023	Maintenance Of Gastrointestinal Epithelium (GO:0030277)	1.3495525437919088e-05	5
+module 110	GO_Biological_Process_2023	Epithelial Structure Maintenance (GO:0010669)	1.3495525437919088e-05	5
+module 110	GO_Biological_Process_2023	Water Transport (GO:0006833)	0.0005539875007787	4
+module 110	GO_Biological_Process_2023	Fluid Transport (GO:0042044)	0.0190468291506711	3
+module 110	GO_Biological_Process_2023	Host-Mediated Regulation Of Intestinal Microbiota Composition (GO:0048874)	0.0451143933319461	2
+module 110	Reactome_2022	Defective GALNT12 Causes CRCS1 R-HSA-5083636	4.489346547576614e-06	5
+module 110	Reactome_2022	Defective GALNT3 Causes HFTC R-HSA-5083625	4.489346547576614e-06	5
+module 110	Reactome_2022	Defective C1GALT1C1 Causes TNPS R-HSA-5083632	4.489346547576614e-06	5
+module 110	Reactome_2022	Termination Of O-glycan Biosynthesis R-HSA-977068	1.4978188323765566e-05	5
+module 110	Reactome_2022	Dectin-2 Family R-HSA-5621480	2.6309732767799186e-05	5
+module 35	GO_Biological_Process_2023	Phosphatidylethanolamine Biosynthetic Process (GO:0006646)	0.0927669801887443	3
+module 35	GO_Biological_Process_2023	Glycerophospholipid Biosynthetic Process (GO:0046474)	0.0927669801887443	7
+module 35	GO_Biological_Process_2023	Regulation Of Organelle Assembly (GO:1902115)	0.4241476054166854	5
+module 35	GO_Biological_Process_2023	Mitochondrion Organization (GO:0007005)	0.4241476054166854	7
+module 35	GO_Biological_Process_2023	Phosphatidylethanolamine Metabolic Process (GO:0046337)	0.4241476054166854	3
+module 35	Reactome_2022	Synthesis Of PE R-HSA-1483213	0.2054665666849794	3
+module 35	Reactome_2022	Synthesis Of PIPs At ER Membrane R-HSA-1483248	0.2682756539226342	2
+module 35	Reactome_2022	Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203	0.2682756539226342	9
+module 35	Reactome_2022	Phospholipid Metabolism R-HSA-1483257	0.282283340001971	8
+module 35	Reactome_2022	Cellular Response To Heat Stress R-HSA-3371556	0.282283340001971	5
+module 172	GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen (GO:0002483)	8.204491520323993e-17	10
+module 172	GO_Biological_Process_2023	Positive Regulation Of T Cell Mediated Cytotoxicity (GO:0001916)	1.2297686618601117e-12	9
+module 172	GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen Via MHC Class I Via ER Pathway (GO:0002484)	1.5095384445873717e-12	7
+module 172	GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen Via MHC Class I Via ER Pathway, TAP-independent (GO:0002486)	1.5095384445873717e-12	7
+module 172	GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen Via MHC Class Ib (GO:0002476)	1.5095384445873717e-12	7
+module 172	Reactome_2022	Endosomal/Vacuolar Pathway R-HSA-1236977	2.464988306347558e-10	6
+module 172	Reactome_2022	ER-Phagosome Pathway R-HSA-1236974	2.464988306347558e-10	10
+module 172	Reactome_2022	Antigen processing-Cross Presentation R-HSA-1236975	7.689308895096887e-10	10
+module 172	Reactome_2022	Antigen Presentation: Folding, Assembly, Peptide Loading Of Class I MHC R-HSA-983170	7.689308895096887e-10	7
+module 172	Reactome_2022	Butyrophilin (BTN) Family Interactions R-HSA-8851680	3.184446620931761e-08	5
+module 200	GO_Biological_Process_2023	Regulation Of Establishment Of T Cell Polarity (GO:1903903)	0.1850615220010133	1
+module 200	GO_Biological_Process_2023	Positive Regulation Of Cysteine-Type Endopeptidase Activity Involved In Apoptotic Signaling Pathway (GO:2001269)	0.1850615220010133	1
+module 200	GO_Biological_Process_2023	Regulation Of Vascular Associated Smooth Muscle Cell Differentiation (GO:1905063)	0.1850615220010133	1
+module 200	GO_Biological_Process_2023	Negative Regulation Of Vascular Associated Smooth Muscle Cell Differentiation (GO:1905064)	0.1850615220010133	1
+module 200	GO_Biological_Process_2023	Sialylation (GO:0097503)	0.1850615220010133	1
+module 200	Reactome_2022	NrCAM Interactions R-HSA-447038	0.3360164838674634	1
+module 200	Reactome_2022	Calcineurin Activates NFAT R-HSA-2025928	0.3360164838674634	1
+module 200	Reactome_2022	Maturation Of Protein 3A R-HSA-9683673	0.3360164838674634	1
+module 200	Reactome_2022	RUNX1 And FOXP3 Control Development Of Regulatory T Lymphocytes (Tregs) R-HSA-8877330	0.3360164838674634	1
+module 200	Reactome_2022	CLEC7A (Dectin-1) Induces NFAT Activation R-HSA-5607763	0.3360164838674634	1
+module 234	GO_Biological_Process_2023	Cilium-Dependent Cell Motility (GO:0060285)	0.2012598435657921	2
+module 234	GO_Biological_Process_2023	Myoblast Differentiation (GO:0045445)	0.2012598435657921	2
+module 234	GO_Biological_Process_2023	Muscle Cell Development (GO:0055001)	0.2012598435657921	2
+module 234	GO_Biological_Process_2023	Positive Regulation Of Exocytosis (GO:0045921)	0.2012598435657921	2
+module 234	GO_Biological_Process_2023	Negative Regulation Of Cell-Substrate Adhesion (GO:0010812)	0.2012598435657921	2
+module 234	Reactome_2022	Regulation Of Signaling By NODAL R-HSA-1433617	0.0541189802356261	2
+module 234	Reactome_2022	Signaling By NODAL R-HSA-1181150	0.1113043697630209	2
+module 234	Reactome_2022	IRF3 Mediated Activation Of Type 1 IFN R-HSA-1606341	0.2504058343113211	1
+module 234	Reactome_2022	Semaphorin Interactions R-HSA-373755	0.2504058343113211	2
+module 234	Reactome_2022	SHC-related Events Triggered By IGF1R R-HSA-2428933	0.2504058343113211	1
+module 6	GO_Biological_Process_2023	Extracellular Matrix Organization (GO:0030198)	1.551058265464867e-18	30
+module 6	GO_Biological_Process_2023	Extracellular Structure Organization (GO:0043062)	1.3466541690361776e-11	19
+module 6	GO_Biological_Process_2023	External Encapsulating Structure Organization (GO:0045229)	1.3466541690361776e-11	19
+module 6	GO_Biological_Process_2023	Collagen Fibril Organization (GO:0030199)	1.0838103551948844e-09	12
+module 6	GO_Biological_Process_2023	Extracellular Matrix Assembly (GO:0085029)	6.866878908788458e-05	6
+module 6	Reactome_2022	Extracellular Matrix Organization R-HSA-1474244	2.3757821178899305e-22	40
+module 6	Reactome_2022	Collagen Formation R-HSA-1474290	3.919082578482778e-10	16
+module 6	Reactome_2022	Collagen Biosynthesis And Modifying Enzymes R-HSA-1650814	5.449563454371358e-10	14
+module 6	Reactome_2022	Collagen Chain Trimerization R-HSA-8948216	5.449563454371358e-10	12
+module 6	Reactome_2022	Assembly Of Collagen Fibrils And Other Multimeric Structures R-HSA-2022090	6.816514583305037e-10	13
+module 7	GO_Biological_Process_2023	Regulation Of Angiogenesis (GO:0045765)	0.0033849182824125	14
+module 7	GO_Biological_Process_2023	Sprouting Angiogenesis (GO:0002040)	0.0077426631843486	7
+module 7	GO_Biological_Process_2023	Extracellular Structure Organization (GO:0043062)	0.0133974924626089	9
+module 7	GO_Biological_Process_2023	External Encapsulating Structure Organization (GO:0045229)	0.0133974924626089	9
+module 7	GO_Biological_Process_2023	Extracellular Matrix Organization (GO:0030198)	0.0165713638963069	11
+module 7	Reactome_2022	Extracellular Matrix Organization R-HSA-1474244	0.0024191159039122	16
+module 7	Reactome_2022	Defective B3GALTL Causes PpS R-HSA-5083635	0.0024191159039122	6
+module 7	Reactome_2022	O-glycosylation Of TSR Domain-Containing Proteins R-HSA-5173214	0.0024191159039122	6
+module 7	Reactome_2022	Crosslinking Of Collagen Fibrils R-HSA-2243919	0.0297436331724416	3
+module 7	Reactome_2022	Collagen Formation R-HSA-1474290	0.0297436331724416	7
+module 184	GO_Biological_Process_2023	Epoxygenase P450 Pathway (GO:0019373)	0.0025800961832419	3
+module 184	GO_Biological_Process_2023	Monoterpenoid Metabolic Process (GO:0016098)	0.0054303094887203	2
+module 184	GO_Biological_Process_2023	Terpenoid Metabolic Process (GO:0006721)	0.0075660600082019	2
+module 184	GO_Biological_Process_2023	Omega-Hydroxylase P450 Pathway (GO:0097267)	0.0120725946558309	2
+module 184	GO_Biological_Process_2023	Arachidonic Acid Metabolic Process (GO:0019369)	0.0152829357997163	3
+module 184	Reactome_2022	Xenobiotics R-HSA-211981	0.0031640889931533	3
+module 184	Reactome_2022	Synthesis Of Epoxy (EET) And Dihydroxyeicosatrienoic Acids (DHET) R-HSA-2142670	0.0054183156589458	2
+module 184	Reactome_2022	Synthesis Of (16-20)-Hydroxyeicosatetraenoic Acids (HETE) R-HSA-2142816	0.0054183156589458	2
+module 184	Reactome_2022	CYP2E1 Reactions R-HSA-211999	0.0061787955046025	2
+module 184	Reactome_2022	Cytochrome P450 - Arranged By Substrate Type R-HSA-211897	0.0122505613613679	3
+module 19	GO_Biological_Process_2023	Proton Motive Force-Driven Mitochondrial ATP Synthesis (GO:0042776)	0.0326009575734874	6
+module 19	GO_Biological_Process_2023	Aerobic Respiration (GO:0009060)	0.0326009575734874	6
+module 19	GO_Biological_Process_2023	Proton Motive Force-Driven ATP Synthesis (GO:0015986)	0.0326009575734874	6
+module 19	GO_Biological_Process_2023	Oxidative Phosphorylation (GO:0006119)	0.0326009575734874	6
+module 19	GO_Biological_Process_2023	Transferrin Transport (GO:0033572)	0.0326009575734874	3
+module 19	Reactome_2022	Complex I Biogenesis R-HSA-6799198	0.0312469523126853	6
+module 19	Reactome_2022	Respiratory Electron Transport, ATP Synthesis By Chemiosmotic Coupling, Heat Production By Uncoupling Proteins R-HSA-163200	0.0318289886290745	8
+module 19	Reactome_2022	Respiratory Electron Transport R-HSA-611105	0.0348705206619302	7
+module 19	Reactome_2022	Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517	0.0416730799953097	9
+module 19	Reactome_2022	mRNA Splicing - Major Pathway R-HSA-72163	0.0721876800362865	9
+module 315	GO_Biological_Process_2023	Peptide Antigen Assembly With MHC Class II Protein Complex (GO:0002503)	5.5292634998006246e-27	10
+module 315	GO_Biological_Process_2023	MHC Class II Protein Complex Assembly (GO:0002399)	5.5292634998006246e-27	10
+module 315	GO_Biological_Process_2023	Immunoglobulin Mediated Immune Response (GO:0016064)	1.0004786284220692e-25	11
+module 315	GO_Biological_Process_2023	Peptide Antigen Assembly With MHC Protein Complex (GO:0002501)	1.20661521279782e-25	10
+module 315	GO_Biological_Process_2023	Immunoglobulin Production Involved In Immunoglobulin-Mediated Immune Response (GO:0002381)	2.0370000459678955e-25	10
+module 315	Reactome_2022	MHC Class II Antigen Presentation R-HSA-2132295	1.0557390902247412e-19	11
+module 315	Reactome_2022	Translocation Of ZAP-70 To Immunological Synapse R-HSA-202430	4.428213625755206e-17	7
+module 315	Reactome_2022	Phosphorylation Of CD3 And TCR Zeta Chains R-HSA-202427	1.1747802080216623e-16	7
+module 315	Reactome_2022	PD-1 Signaling R-HSA-389948	1.320894851407896e-16	7
+module 315	Reactome_2022	Generation Of Second Messenger Molecules R-HSA-202433	3.0400339189572283e-15	7
+module 265	GO_Biological_Process_2023	mRNA Splicing, Via Spliceosome (GO:0000398)	1.3765992480995682e-17	16
+module 265	GO_Biological_Process_2023	mRNA Processing (GO:0006397)	4.0535055094043044e-16	15
+module 265	GO_Biological_Process_2023	RNA Splicing, Via Transesterification Reactions With Bulged Adenosine As Nucleophile (GO:0000377)	9.888284254593174e-16	14
+module 265	GO_Biological_Process_2023	RNA Processing (GO:0006396)	1.7343800633733304e-12	12
+module 265	GO_Biological_Process_2023	RNA Splicing (GO:0008380)	8.013086195740332e-09	8
+module 265	Reactome_2022	mRNA Splicing - Major Pathway R-HSA-72163	1.4923977266979964e-17	15
+module 265	Reactome_2022	mRNA Splicing R-HSA-72172	1.4923977266979964e-17	15
+module 265	Reactome_2022	Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203	4.2315172980186404e-16	15
+module 265	Reactome_2022	Metabolism Of RNA R-HSA-8953854	3.854347015648814e-12	17
+module 265	Reactome_2022	mRNA 3-End Processing R-HSA-72187	0.00025209497069731985	4
+module 29	GO_Biological_Process_2023	Regulation Of DNA-templated Transcription (GO:0006355)	0.12074086501537501	39
+module 29	GO_Biological_Process_2023	Base-Excision Repair, Gap-Filling (GO:0006287)	0.12074086501537501	3
+module 29	GO_Biological_Process_2023	Phosphatidylcholine Acyl-Chain Remodeling (GO:0036151)	0.12074086501537501	3
+module 29	GO_Biological_Process_2023	Nucleotide-Excision Repair (GO:0006289)	0.13320332114027333	5
+module 29	GO_Biological_Process_2023	Base-Excision Repair (GO:0006284)	0.17683578485780913	4
+module 29	Reactome_2022	Metabolism Of RNA R-HSA-8953854	0.00047541904155783767	24
+module 29	Reactome_2022	mRNA Splicing - Major Pathway R-HSA-72163	0.014746615645204297	10
+module 29	Reactome_2022	mRNA Splicing R-HSA-72172	0.014746615645204297	10
+module 29	Reactome_2022	Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203	0.01880336878375998	11
+module 29	Reactome_2022	AKT Phosphorylates Targets In Cytosol R-HSA-198323	0.06625317147506767	3
+module 73	GO_Biological_Process_2023	Positive Regulation Of Helicase Activity (GO:0051096)	0.3952165070536373	2
+module 73	GO_Biological_Process_2023	Regulation Of Helicase Activity (GO:0051095)	0.3952165070536373	2
+module 73	GO_Biological_Process_2023	Mitochondrial Protein Processing (GO:0034982)	0.3952165070536373	2
+module 73	GO_Biological_Process_2023	Modification-Dependent Protein Catabolic Process (GO:0019941)	0.3952165070536373	6
+module 73	GO_Biological_Process_2023	Retrograde Vesicle-Mediated Transport, Golgi To Endoplasmic Reticulum (GO:0006890)	0.3952165070536373	3
+module 73	Reactome_2022	Signaling By BRAF And RAF1 Fusions R-HSA-6802952	0.00015814621516285865	7
+module 73	Reactome_2022	Oncogenic MAPK Signaling R-HSA-6802957	0.0003856755471606531	7
+module 73	Reactome_2022	Generic Transcription Pathway R-HSA-212436	0.13204150106509777	19
+module 73	Reactome_2022	Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202	0.13204150106509777	10
+module 73	Reactome_2022	Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442	0.14864820727453085	6
+module 47	GO_Biological_Process_2023	Stress-Activated MAPK Cascade (GO:0051403)	0.228539215380853	4
+module 47	GO_Biological_Process_2023	Regulation Of Transport (GO:0051049)	0.228539215380853	4
+module 47	GO_Biological_Process_2023	Regulation Of Pentose-Phosphate Shunt (GO:0043456)	0.228539215380853	2
+module 47	GO_Biological_Process_2023	Vesicle Transport Along Microtubule (GO:0047496)	0.228539215380853	3
+module 47	GO_Biological_Process_2023	Regulation Of Mitochondrion Organization (GO:0010821)	0.228539215380853	4
+module 47	Reactome_2022	Defective Intrinsic Pathway For Apoptosis R-HSA-9734009	0.21770015323858566	3
+module 47	Reactome_2022	Glucose Metabolism R-HSA-70326	0.21770015323858566	5
+module 47	Reactome_2022	Oxidative Stress Induced Senescence R-HSA-2559580	0.21770015323858566	5
+module 47	Reactome_2022	Loss Of MECP2 Binding Ability To NCoR/SMRT Complex R-HSA-9022537	0.21770015323858566	2
+module 47	Reactome_2022	Uptake And Actions Of Bacterial Toxins R-HSA-5339562	0.21770015323858566	3
+module 49	GO_Biological_Process_2023	Oligosaccharide-Lipid Intermediate Biosynthetic Process (GO:0006490)	0.09230215112041797	3
+module 49	GO_Biological_Process_2023	Dolichol Metabolic Process (GO:0019348)	0.09230215112041797	3
+module 49	GO_Biological_Process_2023	Dolichol-Linked Oligosaccharide Biosynthetic Process (GO:0006488)	0.09230215112041797	3
+module 49	GO_Biological_Process_2023	mRNA Cis Splicing, Via Spliceosome (GO:0045292)	0.10212827624329883	3
+module 49	GO_Biological_Process_2023	Regulation Of Transcription Involved In G1/S Transition Of Mitotic Cell Cycle (GO:0000083)	0.11492926798100449	3
+module 49	Reactome_2022	Biosynthesis Of N-glycan Precursor (Dolichol LLO) And Transfer To Protein R-HSA-446193	0.12709688950011566	5
+module 49	Reactome_2022	Diseases Associated With N-glycosylation Of Proteins R-HSA-3781860	0.12709688950011566	3
+module 49	Reactome_2022	Cell Cycle R-HSA-1640170	0.12709688950011566	15
+module 49	Reactome_2022	Sensing Of DNA Double Strand Breaks R-HSA-5693548	0.1557318952817789	2
+module 49	Reactome_2022	HDR Thru Homologous Recombination (HRR) R-HSA-5685942	0.31106099766841544	4
+module 235	GO_Biological_Process_2023	Response To Endoplasmic Reticulum Stress (GO:0034976)	3.290470669915747e-08	9
+module 235	GO_Biological_Process_2023	Ubiquitin-Dependent ERAD Pathway (GO:0030433)	0.0008110325933943206	5
+module 235	GO_Biological_Process_2023	ERAD Pathway (GO:0036503)	0.0014404010113280015	5
+module 235	GO_Biological_Process_2023	Endoplasmic Reticulum To Cytosol Transport (GO:1903513)	0.0017529297319044605	3
+module 235	GO_Biological_Process_2023	Retrograde Protein Transport, ER To Cytosol (GO:0030970)	0.002086879413724934	3
+module 235	Reactome_2022	Unfolded Protein Response (UPR) R-HSA-381119	2.103156552754821e-11	10
+module 235	Reactome_2022	IRE1alpha Activates Chaperones R-HSA-381070	9.423691723782546e-09	7
+module 235	Reactome_2022	XBP1(S) Activates Chaperone Genes R-HSA-381038	2.966951796981841e-07	6
+module 235	Reactome_2022	Antigen Presentation: Folding, Assembly, Peptide Loading Of Class I MHC R-HSA-983170	8.833955150454341e-07	5
+module 235	Reactome_2022	Cellular Responses To Stress R-HSA-2262752	6.339150814379723e-06	13
+module 65	GO_Biological_Process_2023	Positive Regulation Of Spindle Assembly (GO:1905832)	0.0063100081136055145	3
+module 65	GO_Biological_Process_2023	Regulation Of Spindle Organization (GO:0090224)	0.10328553297890833	3
+module 65	GO_Biological_Process_2023	Chitin Catabolic Process (GO:0006032)	0.10328553297890833	2
+module 65	GO_Biological_Process_2023	Chitin Metabolic Process (GO:0006030)	0.10328553297890833	2
+module 65	GO_Biological_Process_2023	Pyrimidine Nucleotide-Sugar Transmembrane Transport (GO:0090481)	0.11392370899520948	2
+module 65	Reactome_2022	Signaling By MET R-HSA-6806834	0.4326636547908133	4
+module 65	Reactome_2022	Transport Of Nucleotide Sugars R-HSA-727802	0.4326636547908133	2
+module 65	Reactome_2022	MET Activates RAP1 And RAC1 R-HSA-8875555	0.4326636547908133	2
+module 65	Reactome_2022	Fanconi Anemia Pathway R-HSA-6783310	0.4326636547908133	3
+module 65	Reactome_2022	Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202	0.4326636547908133	5
