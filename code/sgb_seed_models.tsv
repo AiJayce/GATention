@@ -1,0 +1,721 @@
+seed	target	split	model	median_spearman
+20261215	CLR	random_donor	M0 protein train mean	
+20261215	CLR	random_donor	M1 celltype.l2 mean	0.6882669166374547
+20261215	CLR	random_donor	M2 cognate RNA linear	0.3635372952760195
+20261215	CLR	random_donor	M3 transcriptome latent ridge	0.871761701948121
+20261215	CLR	random_donor	M4 cognate + latent ridge	0.8775679416309607
+20261215	CLR	random_donor	GATention	0.9301330014262261
+20261215	CLR	random_donor	Oracle celltype x donor	0.8918770943937426
+20261215	CLR	random_donor	T2Pdecoder (paper)	0.8292506699797104
+20261215	CLR	random_donor	T2P-M0 frozen encoder	0.28103229815528896
+20261215	CLR	random_donor	T2P-M1 control	0.8308573404687334
+20261215	CLR	random_donor	T2P-M2 H1	0.8284023178246623
+20261215	CLR	random_donor	T2P-M3 H3	0.8354008463932602
+20261215	CLR	random_donor	T2P-M4 H6	0.837639072116714
+20261215	CLR	random_donor	T2P-M5 ALL	0.8428704515026607
+20261215	CLR	random_donor	T2P-M6 MLP	0.8414022221401831
+20261215	CLR	leave_donor_out	M0 protein train mean	
+20261215	CLR	leave_donor_out	M1 celltype.l2 mean	0.6394258728267281
+20261215	CLR	leave_donor_out	M2 cognate RNA linear	0.3268845434286094
+20261215	CLR	leave_donor_out	M3 transcriptome latent ridge	0.8224081608673848
+20261215	CLR	leave_donor_out	M4 cognate + latent ridge	0.8250358910080047
+20261215	CLR	leave_donor_out	GATention	0.8880124428944168
+20261215	CLR	leave_donor_out	Oracle celltype x donor	0.855778145533443
+20261215	CLR	leave_donor_out	T2Pdecoder (paper)	0.7688829432656326
+20261215	CLR	leave_donor_out	T2P-M0 frozen encoder	0.14003030758547697
+20261215	CLR	leave_donor_out	T2P-M1 control	0.7747742730028886
+20261215	CLR	leave_donor_out	T2P-M2 H1	0.7744691471485541
+20261215	CLR	leave_donor_out	T2P-M3 H3	0.7948776088081546
+20261215	CLR	leave_donor_out	T2P-M4 H6	0.7768468828569577
+20261215	CLR	leave_donor_out	T2P-M5 ALL	0.7955974073685651
+20261215	CLR	leave_donor_out	T2P-M6 MLP	0.7957333404052287
+20261215	CLR	leave_celltype_out	M0 protein train mean	
+20261215	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261215	CLR	leave_celltype_out	M2 cognate RNA linear	0.2706856201210407
+20261215	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.7266762316944456
+20261215	CLR	leave_celltype_out	M4 cognate + latent ridge	0.7331149255216585
+20261215	CLR	leave_celltype_out	GATention	0.7851209712282443
+20261215	CLR	leave_celltype_out	Oracle celltype x donor	0.8283056835098255
+20261215	CLR	leave_celltype_out	T2Pdecoder (paper)	0.6653220978242962
+20261215	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.31744853563720543
+20261215	CLR	leave_celltype_out	T2P-M1 control	0.6754449042980635
+20261215	CLR	leave_celltype_out	T2P-M2 H1	0.6757407458764073
+20261215	CLR	leave_celltype_out	T2P-M3 H3	0.6969525952003028
+20261215	CLR	leave_celltype_out	T2P-M4 H6	0.6765227236022363
+20261215	CLR	leave_celltype_out	T2P-M5 ALL	0.6989719362411236
+20261215	CLR	leave_celltype_out	T2P-M6 MLP	0.7057378483580953
+20261215	DSB	random_donor	M0 protein train mean	
+20261215	DSB	random_donor	M1 celltype.l2 mean	0.7456792597756987
+20261215	DSB	random_donor	M2 cognate RNA linear	0.401045340840244
+20261215	DSB	random_donor	M3 transcriptome latent ridge	0.8194407505882335
+20261215	DSB	random_donor	M4 cognate + latent ridge	0.8249117178829771
+20261215	DSB	random_donor	GATention	0.8960011421863828
+20261215	DSB	random_donor	Oracle celltype x donor	0.8588835777530917
+20261215	DSB	random_donor	T2Pdecoder (paper)	0.79552773004018
+20261215	DSB	random_donor	T2P-M0 frozen encoder	0.2387934262502458
+20261215	DSB	random_donor	T2P-M1 control	0.7986090339710038
+20261215	DSB	random_donor	T2P-M2 H1	0.798595849101809
+20261215	DSB	random_donor	T2P-M3 H3	0.8015839171718984
+20261215	DSB	random_donor	T2P-M4 H6	0.7963919040382617
+20261215	DSB	random_donor	T2P-M5 ALL	0.8028556919833735
+20261215	DSB	random_donor	T2P-M6 MLP	0.8006472263932451
+20261215	DSB	leave_donor_out	M0 protein train mean	
+20261215	DSB	leave_donor_out	M1 celltype.l2 mean	0.6868007755052756
+20261215	DSB	leave_donor_out	M2 cognate RNA linear	0.31575069453624544
+20261215	DSB	leave_donor_out	M3 transcriptome latent ridge	0.7561904240073639
+20261215	DSB	leave_donor_out	M4 cognate + latent ridge	0.7628441799476051
+20261215	DSB	leave_donor_out	GATention	0.8528337720545942
+20261215	DSB	leave_donor_out	Oracle celltype x donor	0.7871570223883675
+20261215	DSB	leave_donor_out	T2Pdecoder (paper)	0.7610264634217709
+20261215	DSB	leave_donor_out	T2P-M0 frozen encoder	0.1384555386183553
+20261215	DSB	leave_donor_out	T2P-M1 control	0.760529150108241
+20261215	DSB	leave_donor_out	T2P-M2 H1	0.7608432447106712
+20261215	DSB	leave_donor_out	T2P-M3 H3	0.7632326247180732
+20261215	DSB	leave_donor_out	T2P-M4 H6	0.760529150108241
+20261215	DSB	leave_donor_out	T2P-M5 ALL	0.7638458911319844
+20261215	DSB	leave_donor_out	T2P-M6 MLP	0.769424264028488
+20261215	DSB	leave_celltype_out	M0 protein train mean	
+20261215	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261215	DSB	leave_celltype_out	M2 cognate RNA linear	0.23567576805691776
+20261215	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.5806306556149541
+20261215	DSB	leave_celltype_out	M4 cognate + latent ridge	0.5911940025807632
+20261215	DSB	leave_celltype_out	GATention	0.6831246319313147
+20261215	DSB	leave_celltype_out	Oracle celltype x donor	0.7319137890792553
+20261215	DSB	leave_celltype_out	T2Pdecoder (paper)	0.5003497570134928
+20261215	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.0031583761119718303
+20261215	DSB	leave_celltype_out	T2P-M1 control	0.5325676145233991
+20261215	DSB	leave_celltype_out	T2P-M2 H1	0.5328611722406472
+20261215	DSB	leave_celltype_out	T2P-M3 H3	0.529445168573419
+20261215	DSB	leave_celltype_out	T2P-M4 H6	0.5323561126726559
+20261215	DSB	leave_celltype_out	T2P-M5 ALL	0.5349524549059784
+20261215	DSB	leave_celltype_out	T2P-M6 MLP	0.5078359274188945
+20261216	CLR	random_donor	M0 protein train mean	
+20261216	CLR	random_donor	M1 celltype.l2 mean	0.6578879125330905
+20261216	CLR	random_donor	M2 cognate RNA linear	0.3422528859481538
+20261216	CLR	random_donor	M3 transcriptome latent ridge	0.8578060930208169
+20261216	CLR	random_donor	M4 cognate + latent ridge	0.8599073637110446
+20261216	CLR	random_donor	GATention	0.9213011028961949
+20261216	CLR	random_donor	Oracle celltype x donor	0.8822419003852019
+20261216	CLR	random_donor	T2Pdecoder (paper)	0.8386015416076766
+20261216	CLR	random_donor	T2P-M0 frozen encoder	0.2997565238669533
+20261216	CLR	random_donor	T2P-M1 control	0.8329000402006537
+20261216	CLR	random_donor	T2P-M2 H1	0.8329000402006537
+20261216	CLR	random_donor	T2P-M3 H3	0.8371695244087882
+20261216	CLR	random_donor	T2P-M4 H6	0.8371807106776432
+20261216	CLR	random_donor	T2P-M5 ALL	0.8390690926887245
+20261216	CLR	random_donor	T2P-M6 MLP	0.8417355688800159
+20261216	CLR	leave_donor_out	M0 protein train mean	
+20261216	CLR	leave_donor_out	M1 celltype.l2 mean	0.6560787421690275
+20261216	CLR	leave_donor_out	M2 cognate RNA linear	0.4126036060181647
+20261216	CLR	leave_donor_out	M3 transcriptome latent ridge	0.8440894106221747
+20261216	CLR	leave_donor_out	M4 cognate + latent ridge	0.8485947165019045
+20261216	CLR	leave_donor_out	GATention	0.8968897685765549
+20261216	CLR	leave_donor_out	Oracle celltype x donor	0.8841642040672438
+20261216	CLR	leave_donor_out	T2Pdecoder (paper)	0.8044807946936317
+20261216	CLR	leave_donor_out	T2P-M0 frozen encoder	0.3009124677940895
+20261216	CLR	leave_donor_out	T2P-M1 control	0.8047549425038892
+20261216	CLR	leave_donor_out	T2P-M2 H1	0.8048360456940449
+20261216	CLR	leave_donor_out	T2P-M3 H3	0.8164620123332812
+20261216	CLR	leave_donor_out	T2P-M4 H6	0.809856892711057
+20261216	CLR	leave_donor_out	T2P-M5 ALL	0.8153902170866776
+20261216	CLR	leave_donor_out	T2P-M6 MLP	0.8161575670864474
+20261216	CLR	leave_celltype_out	M0 protein train mean	
+20261216	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261216	CLR	leave_celltype_out	M2 cognate RNA linear	0.23058168797882084
+20261216	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.6486590763241831
+20261216	CLR	leave_celltype_out	M4 cognate + latent ridge	0.6612728674678268
+20261216	CLR	leave_celltype_out	GATention	0.7274037051102301
+20261216	CLR	leave_celltype_out	Oracle celltype x donor	0.8783626015989989
+20261216	CLR	leave_celltype_out	T2Pdecoder (paper)	0.639205094831536
+20261216	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.2982501418099674
+20261216	CLR	leave_celltype_out	T2P-M1 control	0.6540975713347481
+20261216	CLR	leave_celltype_out	T2P-M2 H1	0.6545665471000675
+20261216	CLR	leave_celltype_out	T2P-M3 H3	0.6531190812156948
+20261216	CLR	leave_celltype_out	T2P-M4 H6	0.6593339609706952
+20261216	CLR	leave_celltype_out	T2P-M5 ALL	0.6559644347494121
+20261216	CLR	leave_celltype_out	T2P-M6 MLP	0.6212535113995624
+20261216	DSB	random_donor	M0 protein train mean	
+20261216	DSB	random_donor	M1 celltype.l2 mean	0.7157753359766079
+20261216	DSB	random_donor	M2 cognate RNA linear	0.3527825701464302
+20261216	DSB	random_donor	M3 transcriptome latent ridge	0.7966046178316117
+20261216	DSB	random_donor	M4 cognate + latent ridge	0.8010995752713543
+20261216	DSB	random_donor	GATention	0.8787242409941797
+20261216	DSB	random_donor	Oracle celltype x donor	0.8220159819961723
+20261216	DSB	random_donor	T2Pdecoder (paper)	0.7950561935224512
+20261216	DSB	random_donor	T2P-M0 frozen encoder	0.2712640483806128
+20261216	DSB	random_donor	T2P-M1 control	0.7931131036652509
+20261216	DSB	random_donor	T2P-M2 H1	0.7930996451855348
+20261216	DSB	random_donor	T2P-M3 H3	0.805610787758027
+20261216	DSB	random_donor	T2P-M4 H6	0.7942549770157132
+20261216	DSB	random_donor	T2P-M5 ALL	0.8059271494240818
+20261216	DSB	random_donor	T2P-M6 MLP	0.8054094349186374
+20261216	DSB	leave_donor_out	M0 protein train mean	
+20261216	DSB	leave_donor_out	M1 celltype.l2 mean	0.716463856099446
+20261216	DSB	leave_donor_out	M2 cognate RNA linear	0.4270761338401723
+20261216	DSB	leave_donor_out	M3 transcriptome latent ridge	0.775376606928081
+20261216	DSB	leave_donor_out	M4 cognate + latent ridge	0.7805574407172442
+20261216	DSB	leave_donor_out	GATention	0.8629837502883074
+20261216	DSB	leave_donor_out	Oracle celltype x donor	0.8220180176446732
+20261216	DSB	leave_donor_out	T2Pdecoder (paper)	0.7775257940156374
+20261216	DSB	leave_donor_out	T2P-M0 frozen encoder	0.24887163409314372
+20261216	DSB	leave_donor_out	T2P-M1 control	0.7774198381531313
+20261216	DSB	leave_donor_out	T2P-M2 H1	0.7774198381531313
+20261216	DSB	leave_donor_out	T2P-M3 H3	0.7835173751251585
+20261216	DSB	leave_donor_out	T2P-M4 H6	0.7763010884285146
+20261216	DSB	leave_donor_out	T2P-M5 ALL	0.782905733763082
+20261216	DSB	leave_donor_out	T2P-M6 MLP	0.7790042909278587
+20261216	DSB	leave_celltype_out	M0 protein train mean	
+20261216	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261216	DSB	leave_celltype_out	M2 cognate RNA linear	0.3033307163716172
+20261216	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.5789213611481576
+20261216	DSB	leave_celltype_out	M4 cognate + latent ridge	0.5729904155565275
+20261216	DSB	leave_celltype_out	GATention	0.6730898131366491
+20261216	DSB	leave_celltype_out	Oracle celltype x donor	0.8340175809790111
+20261216	DSB	leave_celltype_out	T2Pdecoder (paper)	0.41250210361819706
+20261216	DSB	leave_celltype_out	T2P-M0 frozen encoder	-0.09746963503042398
+20261216	DSB	leave_celltype_out	T2P-M1 control	0.4253268162157693
+20261216	DSB	leave_celltype_out	T2P-M2 H1	0.4246476464969072
+20261216	DSB	leave_celltype_out	T2P-M3 H3	0.49433855251245934
+20261216	DSB	leave_celltype_out	T2P-M4 H6	0.44441495988700336
+20261216	DSB	leave_celltype_out	T2P-M5 ALL	0.4997466502843017
+20261216	DSB	leave_celltype_out	T2P-M6 MLP	0.43087655121930357
+20261217	CLR	random_donor	M0 protein train mean	
+20261217	CLR	random_donor	M1 celltype.l2 mean	0.6588746401764423
+20261217	CLR	random_donor	M2 cognate RNA linear	0.3821218072427174
+20261217	CLR	random_donor	M3 transcriptome latent ridge	0.8664931225157926
+20261217	CLR	random_donor	M4 cognate + latent ridge	0.8727231896944985
+20261217	CLR	random_donor	GATention	0.9247155403248465
+20261217	CLR	random_donor	Oracle celltype x donor	0.8851355454299741
+20261217	CLR	random_donor	T2Pdecoder (paper)	0.8321462846278485
+20261217	CLR	random_donor	T2P-M0 frozen encoder	0.25322414485867906
+20261217	CLR	random_donor	T2P-M1 control	0.8343949737317262
+20261217	CLR	random_donor	T2P-M2 H1	0.8339287206842138
+20261217	CLR	random_donor	T2P-M3 H3	0.8429307276870728
+20261217	CLR	random_donor	T2P-M4 H6	0.8366295644713164
+20261217	CLR	random_donor	T2P-M5 ALL	0.842111411316757
+20261217	CLR	random_donor	T2P-M6 MLP	0.8532326038772515
+20261217	CLR	leave_donor_out	M0 protein train mean	
+20261217	CLR	leave_donor_out	M1 celltype.l2 mean	0.6790894823353528
+20261217	CLR	leave_donor_out	M2 cognate RNA linear	0.3528041521049463
+20261217	CLR	leave_donor_out	M3 transcriptome latent ridge	0.8272454299853557
+20261217	CLR	leave_donor_out	M4 cognate + latent ridge	0.8270873100035347
+20261217	CLR	leave_donor_out	GATention	0.8910930793314144
+20261217	CLR	leave_donor_out	Oracle celltype x donor	0.8774814422387078
+20261217	CLR	leave_donor_out	T2Pdecoder (paper)	0.7892424505553224
+20261217	CLR	leave_donor_out	T2P-M0 frozen encoder	0.32450323183356056
+20261217	CLR	leave_donor_out	T2P-M1 control	0.7914831401807806
+20261217	CLR	leave_donor_out	T2P-M2 H1	0.7897330896833812
+20261217	CLR	leave_donor_out	T2P-M3 H3	0.7996546293490885
+20261217	CLR	leave_donor_out	T2P-M4 H6	0.7938826503560066
+20261217	CLR	leave_donor_out	T2P-M5 ALL	0.798584179164773
+20261217	CLR	leave_donor_out	T2P-M6 MLP	0.8067593925162854
+20261217	CLR	leave_celltype_out	M0 protein train mean	
+20261217	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261217	CLR	leave_celltype_out	M2 cognate RNA linear	0.24400304232143322
+20261217	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.6865594259981065
+20261217	CLR	leave_celltype_out	M4 cognate + latent ridge	0.7073494355656319
+20261217	CLR	leave_celltype_out	GATention	0.7335415604125329
+20261217	CLR	leave_celltype_out	Oracle celltype x donor	0.8404687136607266
+20261217	CLR	leave_celltype_out	T2Pdecoder (paper)	0.4846969228802844
+20261217	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.05883382908254753
+20261217	CLR	leave_celltype_out	T2P-M1 control	0.49591059637575685
+20261217	CLR	leave_celltype_out	T2P-M2 H1	0.49745926976575083
+20261217	CLR	leave_celltype_out	T2P-M3 H3	0.6099638766968087
+20261217	CLR	leave_celltype_out	T2P-M4 H6	0.5021638615575337
+20261217	CLR	leave_celltype_out	T2P-M5 ALL	0.6090098541789984
+20261217	CLR	leave_celltype_out	T2P-M6 MLP	0.5910114897170817
+20261217	DSB	random_donor	M0 protein train mean	
+20261217	DSB	random_donor	M1 celltype.l2 mean	0.7321791253012707
+20261217	DSB	random_donor	M2 cognate RNA linear	0.3728893705274705
+20261217	DSB	random_donor	M3 transcriptome latent ridge	0.813432115872442
+20261217	DSB	random_donor	M4 cognate + latent ridge	0.817913784474277
+20261217	DSB	random_donor	GATention	0.8922290823072577
+20261217	DSB	random_donor	Oracle celltype x donor	0.8536280817555716
+20261217	DSB	random_donor	T2Pdecoder (paper)	0.7831610538455758
+20261217	DSB	random_donor	T2P-M0 frozen encoder	0.3351189247378963
+20261217	DSB	random_donor	T2P-M1 control	0.7833632646705013
+20261217	DSB	random_donor	T2P-M2 H1	0.782097292811949
+20261217	DSB	random_donor	T2P-M3 H3	0.7803438591049754
+20261217	DSB	random_donor	T2P-M4 H6	0.7816757517197487
+20261217	DSB	random_donor	T2P-M5 ALL	0.7851546238103246
+20261217	DSB	random_donor	T2P-M6 MLP	0.7902787750132676
+20261217	DSB	leave_donor_out	M0 protein train mean	
+20261217	DSB	leave_donor_out	M1 celltype.l2 mean	0.7209944700093224
+20261217	DSB	leave_donor_out	M2 cognate RNA linear	0.36765426634018317
+20261217	DSB	leave_donor_out	M3 transcriptome latent ridge	0.7799503863051052
+20261217	DSB	leave_donor_out	M4 cognate + latent ridge	0.78027170756956
+20261217	DSB	leave_donor_out	GATention	0.8577427978084128
+20261217	DSB	leave_donor_out	Oracle celltype x donor	0.8288569307375863
+20261217	DSB	leave_donor_out	T2Pdecoder (paper)	0.780178192698076
+20261217	DSB	leave_donor_out	T2P-M0 frozen encoder	0.2859335075493612
+20261217	DSB	leave_donor_out	T2P-M1 control	0.7861079129424833
+20261217	DSB	leave_donor_out	T2P-M2 H1	0.7861406100085844
+20261217	DSB	leave_donor_out	T2P-M3 H3	0.7849429694995707
+20261217	DSB	leave_donor_out	T2P-M4 H6	0.7865119552593041
+20261217	DSB	leave_donor_out	T2P-M5 ALL	0.7860656213704993
+20261217	DSB	leave_donor_out	T2P-M6 MLP	0.7870571378074028
+20261217	DSB	leave_celltype_out	M0 protein train mean	
+20261217	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261217	DSB	leave_celltype_out	M2 cognate RNA linear	0.20218346427483097
+20261217	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.5901594711677469
+20261217	DSB	leave_celltype_out	M4 cognate + latent ridge	0.5990881068584639
+20261217	DSB	leave_celltype_out	GATention	0.6963486426150741
+20261217	DSB	leave_celltype_out	Oracle celltype x donor	0.72097625943218
+20261217	DSB	leave_celltype_out	T2Pdecoder (paper)	0.4296307257793315
+20261217	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.06446998266428906
+20261217	DSB	leave_celltype_out	T2P-M1 control	0.5010190469454031
+20261217	DSB	leave_celltype_out	T2P-M2 H1	0.5041544900980455
+20261217	DSB	leave_celltype_out	T2P-M3 H3	0.5077326950019296
+20261217	DSB	leave_celltype_out	T2P-M4 H6	0.5039625191257442
+20261217	DSB	leave_celltype_out	T2P-M5 ALL	0.5112132391720058
+20261217	DSB	leave_celltype_out	T2P-M6 MLP	0.5053879066973921
+20261218	CLR	random_donor	M0 protein train mean	
+20261218	CLR	random_donor	M1 celltype.l2 mean	0.6413050051026719
+20261218	CLR	random_donor	M2 cognate RNA linear	0.34281157700960524
+20261218	CLR	random_donor	M3 transcriptome latent ridge	0.8267791818454909
+20261218	CLR	random_donor	M4 cognate + latent ridge	0.8291699623857789
+20261218	CLR	random_donor	GATention	0.9203807996033592
+20261218	CLR	random_donor	Oracle celltype x donor	0.8663955921227343
+20261218	CLR	random_donor	T2Pdecoder (paper)	0.8112178690531922
+20261218	CLR	random_donor	T2P-M0 frozen encoder	0.25326393280458054
+20261218	CLR	random_donor	T2P-M1 control	0.8150152345546319
+20261218	CLR	random_donor	T2P-M2 H1	0.8156129841493973
+20261218	CLR	random_donor	T2P-M3 H3	0.820271466322888
+20261218	CLR	random_donor	T2P-M4 H6	0.8187908161787114
+20261218	CLR	random_donor	T2P-M5 ALL	0.8176458555846564
+20261218	CLR	random_donor	T2P-M6 MLP	0.8217351250427236
+20261218	CLR	leave_donor_out	M0 protein train mean	
+20261218	CLR	leave_donor_out	M1 celltype.l2 mean	0.780396660509791
+20261218	CLR	leave_donor_out	M2 cognate RNA linear	0.43515984969996246
+20261218	CLR	leave_donor_out	M3 transcriptome latent ridge	0.7284550518263231
+20261218	CLR	leave_donor_out	M4 cognate + latent ridge	0.7331882091838015
+20261218	CLR	leave_donor_out	GATention	0.8139656722294981
+20261218	CLR	leave_donor_out	Oracle celltype x donor	0.8342070516994053
+20261218	CLR	leave_donor_out	T2Pdecoder (paper)	0.700906144099013
+20261218	CLR	leave_donor_out	T2P-M0 frozen encoder	0.23858760522396533
+20261218	CLR	leave_donor_out	T2P-M1 control	0.708187254892398
+20261218	CLR	leave_donor_out	T2P-M2 H1	0.7077822738592792
+20261218	CLR	leave_donor_out	T2P-M3 H3	0.7141002038638123
+20261218	CLR	leave_donor_out	T2P-M4 H6	0.7107614013057347
+20261218	CLR	leave_donor_out	T2P-M5 ALL	0.7149130665357888
+20261218	CLR	leave_donor_out	T2P-M6 MLP	0.7018740223290172
+20261218	CLR	leave_celltype_out	M0 protein train mean	
+20261218	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261218	CLR	leave_celltype_out	M2 cognate RNA linear	0.2704981884288655
+20261218	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.727122636060501
+20261218	CLR	leave_celltype_out	M4 cognate + latent ridge	0.7429572977015793
+20261218	CLR	leave_celltype_out	GATention	0.7931986775573114
+20261218	CLR	leave_celltype_out	Oracle celltype x donor	0.8501562405396678
+20261218	CLR	leave_celltype_out	T2Pdecoder (paper)	0.6643383023992575
+20261218	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.04114237904584692
+20261218	CLR	leave_celltype_out	T2P-M1 control	0.6725537590434458
+20261218	CLR	leave_celltype_out	T2P-M2 H1	0.6722513166436797
+20261218	CLR	leave_celltype_out	T2P-M3 H3	0.6652421171752002
+20261218	CLR	leave_celltype_out	T2P-M4 H6	0.6725537590434458
+20261218	CLR	leave_celltype_out	T2P-M5 ALL	0.6695200453339633
+20261218	CLR	leave_celltype_out	T2P-M6 MLP	0.6568871502647479
+20261218	DSB	random_donor	M0 protein train mean	
+20261218	DSB	random_donor	M1 celltype.l2 mean	0.6964576713288745
+20261218	DSB	random_donor	M2 cognate RNA linear	0.3471916036707063
+20261218	DSB	random_donor	M3 transcriptome latent ridge	0.7818797787019467
+20261218	DSB	random_donor	M4 cognate + latent ridge	0.7874828097977781
+20261218	DSB	random_donor	GATention	0.8884079492853908
+20261218	DSB	random_donor	Oracle celltype x donor	0.8369595832599133
+20261218	DSB	random_donor	T2Pdecoder (paper)	0.7534775237220979
+20261218	DSB	random_donor	T2P-M0 frozen encoder	0.2644994032306797
+20261218	DSB	random_donor	T2P-M1 control	0.7673118107172756
+20261218	DSB	random_donor	T2P-M2 H1	0.7704918211343257
+20261218	DSB	random_donor	T2P-M3 H3	0.7669549908061146
+20261218	DSB	random_donor	T2P-M4 H6	0.7710405570050305
+20261218	DSB	random_donor	T2P-M5 ALL	0.7708922088002073
+20261218	DSB	random_donor	T2P-M6 MLP	0.767895836469304
+20261218	DSB	leave_donor_out	M0 protein train mean	
+20261218	DSB	leave_donor_out	M1 celltype.l2 mean	0.7557688655258232
+20261218	DSB	leave_donor_out	M2 cognate RNA linear	0.3794787637057894
+20261218	DSB	leave_donor_out	M3 transcriptome latent ridge	0.7296153386085
+20261218	DSB	leave_donor_out	M4 cognate + latent ridge	0.7300919106983068
+20261218	DSB	leave_donor_out	GATention	0.8201809002556129
+20261218	DSB	leave_donor_out	Oracle celltype x donor	0.8148804656705322
+20261218	DSB	leave_donor_out	T2Pdecoder (paper)	0.7037908863481067
+20261218	DSB	leave_donor_out	T2P-M0 frozen encoder	0.2172885599596277
+20261218	DSB	leave_donor_out	T2P-M1 control	0.7131210055707033
+20261218	DSB	leave_donor_out	T2P-M2 H1	0.7103060877581755
+20261218	DSB	leave_donor_out	T2P-M3 H3	0.7136033018647558
+20261218	DSB	leave_donor_out	T2P-M4 H6	0.7131210055707033
+20261218	DSB	leave_donor_out	T2P-M5 ALL	0.7064603163765122
+20261218	DSB	leave_donor_out	T2P-M6 MLP	0.7104894804924811
+20261218	DSB	leave_celltype_out	M0 protein train mean	
+20261218	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261218	DSB	leave_celltype_out	M2 cognate RNA linear	0.2304245669181682
+20261218	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.6141193266368492
+20261218	DSB	leave_celltype_out	M4 cognate + latent ridge	0.6278862187087509
+20261218	DSB	leave_celltype_out	GATention	0.738153701539075
+20261218	DSB	leave_celltype_out	Oracle celltype x donor	0.7665140216499637
+20261218	DSB	leave_celltype_out	T2Pdecoder (paper)	0.5792600297069166
+20261218	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.17563009613859082
+20261218	DSB	leave_celltype_out	T2P-M1 control	0.5790715932369733
+20261218	DSB	leave_celltype_out	T2P-M2 H1	0.5800709592128177
+20261218	DSB	leave_celltype_out	T2P-M3 H3	0.5874459807071487
+20261218	DSB	leave_celltype_out	T2P-M4 H6	0.5791918847636159
+20261218	DSB	leave_celltype_out	T2P-M5 ALL	0.5790371170545676
+20261218	DSB	leave_celltype_out	T2P-M6 MLP	0.5750439839871602
+20261219	CLR	random_donor	M0 protein train mean	
+20261219	CLR	random_donor	M1 celltype.l2 mean	0.6744844649477134
+20261219	CLR	random_donor	M2 cognate RNA linear	0.3525313099993019
+20261219	CLR	random_donor	M3 transcriptome latent ridge	0.8685821139071914
+20261219	CLR	random_donor	M4 cognate + latent ridge	0.8712541786845194
+20261219	CLR	random_donor	GATention	0.9189189665969854
+20261219	CLR	random_donor	Oracle celltype x donor	0.8749520716317063
+20261219	CLR	random_donor	T2Pdecoder (paper)	0.825324937243614
+20261219	CLR	random_donor	T2P-M0 frozen encoder	0.29456449066356194
+20261219	CLR	random_donor	T2P-M1 control	0.8244109267638681
+20261219	CLR	random_donor	T2P-M2 H1	0.8224365589690669
+20261219	CLR	random_donor	T2P-M3 H3	0.8348331613347095
+20261219	CLR	random_donor	T2P-M4 H6	0.8265666428514727
+20261219	CLR	random_donor	T2P-M5 ALL	0.8355336808587583
+20261219	CLR	random_donor	T2P-M6 MLP	0.83339842819719
+20261219	CLR	leave_donor_out	M0 protein train mean	
+20261219	CLR	leave_donor_out	M1 celltype.l2 mean	0.6720568429017191
+20261219	CLR	leave_donor_out	M2 cognate RNA linear	0.3805899446466451
+20261219	CLR	leave_donor_out	M3 transcriptome latent ridge	0.849458081902865
+20261219	CLR	leave_donor_out	M4 cognate + latent ridge	0.8551167697165911
+20261219	CLR	leave_donor_out	GATention	0.9185717491224298
+20261219	CLR	leave_donor_out	Oracle celltype x donor	0.8812531341157233
+20261219	CLR	leave_donor_out	T2Pdecoder (paper)	0.8009305175436505
+20261219	CLR	leave_donor_out	T2P-M0 frozen encoder	0.2863872443328717
+20261219	CLR	leave_donor_out	T2P-M1 control	0.8026743348376517
+20261219	CLR	leave_donor_out	T2P-M2 H1	0.8022637715276546
+20261219	CLR	leave_donor_out	T2P-M3 H3	0.8159027634175819
+20261219	CLR	leave_donor_out	T2P-M4 H6	0.8080050351317614
+20261219	CLR	leave_donor_out	T2P-M5 ALL	0.8170128821474893
+20261219	CLR	leave_donor_out	T2P-M6 MLP	0.8381936418493922
+20261219	CLR	leave_celltype_out	M0 protein train mean	
+20261219	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261219	CLR	leave_celltype_out	M2 cognate RNA linear	0.33558647999447344
+20261219	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.7898915320741025
+20261219	CLR	leave_celltype_out	M4 cognate + latent ridge	0.8045288473154385
+20261219	CLR	leave_celltype_out	GATention	0.8475410897826358
+20261219	CLR	leave_celltype_out	Oracle celltype x donor	0.8865995389035621
+20261219	CLR	leave_celltype_out	T2Pdecoder (paper)	0.5797653033275663
+20261219	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.23612338664517935
+20261219	CLR	leave_celltype_out	T2P-M1 control	0.592098653010209
+20261219	CLR	leave_celltype_out	T2P-M2 H1	0.5973585850745115
+20261219	CLR	leave_celltype_out	T2P-M3 H3	0.6916655739297364
+20261219	CLR	leave_celltype_out	T2P-M4 H6	0.6129985761397965
+20261219	CLR	leave_celltype_out	T2P-M5 ALL	0.7040987517681705
+20261219	CLR	leave_celltype_out	T2P-M6 MLP	0.7210336628542695
+20261219	DSB	random_donor	M0 protein train mean	
+20261219	DSB	random_donor	M1 celltype.l2 mean	0.7398625009627858
+20261219	DSB	random_donor	M2 cognate RNA linear	0.36128311093061044
+20261219	DSB	random_donor	M3 transcriptome latent ridge	0.8022938442133489
+20261219	DSB	random_donor	M4 cognate + latent ridge	0.8102336535153873
+20261219	DSB	random_donor	GATention	0.8826914697502934
+20261219	DSB	random_donor	Oracle celltype x donor	0.8352589721183525
+20261219	DSB	random_donor	T2Pdecoder (paper)	0.7792236246725412
+20261219	DSB	random_donor	T2P-M0 frozen encoder	0.2588746879768552
+20261219	DSB	random_donor	T2P-M1 control	0.7854182212696146
+20261219	DSB	random_donor	T2P-M2 H1	0.7830622811427767
+20261219	DSB	random_donor	T2P-M3 H3	0.7909214716025863
+20261219	DSB	random_donor	T2P-M4 H6	0.7864191650569361
+20261219	DSB	random_donor	T2P-M5 ALL	0.7899341112963405
+20261219	DSB	random_donor	T2P-M6 MLP	0.7852626286682015
+20261219	DSB	leave_donor_out	M0 protein train mean	
+20261219	DSB	leave_donor_out	M1 celltype.l2 mean	0.7297813244092024
+20261219	DSB	leave_donor_out	M2 cognate RNA linear	0.4001242013932218
+20261219	DSB	leave_donor_out	M3 transcriptome latent ridge	0.803969473355877
+20261219	DSB	leave_donor_out	M4 cognate + latent ridge	0.8055071058945361
+20261219	DSB	leave_donor_out	GATention	0.8817621664404672
+20261219	DSB	leave_donor_out	Oracle celltype x donor	0.8447789303692501
+20261219	DSB	leave_donor_out	T2Pdecoder (paper)	0.776386843726822
+20261219	DSB	leave_donor_out	T2P-M0 frozen encoder	0.26891957011497397
+20261219	DSB	leave_donor_out	T2P-M1 control	0.7801552267395508
+20261219	DSB	leave_donor_out	T2P-M2 H1	0.7801844038275709
+20261219	DSB	leave_donor_out	T2P-M3 H3	0.7879410632084562
+20261219	DSB	leave_donor_out	T2P-M4 H6	0.7801552267395508
+20261219	DSB	leave_donor_out	T2P-M5 ALL	0.7867652265612464
+20261219	DSB	leave_donor_out	T2P-M6 MLP	0.7843473259083049
+20261219	DSB	leave_celltype_out	M0 protein train mean	
+20261219	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261219	DSB	leave_celltype_out	M2 cognate RNA linear	0.3289365704605201
+20261219	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.7385603584789207
+20261219	DSB	leave_celltype_out	M4 cognate + latent ridge	0.7465222720558891
+20261219	DSB	leave_celltype_out	GATention	0.8230163625591485
+20261219	DSB	leave_celltype_out	Oracle celltype x donor	0.8456518848046337
+20261219	DSB	leave_celltype_out	T2Pdecoder (paper)	0.6946660079403462
+20261219	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.27534199991374086
+20261219	DSB	leave_celltype_out	T2P-M1 control	0.7049434574345528
+20261219	DSB	leave_celltype_out	T2P-M2 H1	0.7110961411635504
+20261219	DSB	leave_celltype_out	T2P-M3 H3	0.7329418988305498
+20261219	DSB	leave_celltype_out	T2P-M4 H6	0.6972100444499443
+20261219	DSB	leave_celltype_out	T2P-M5 ALL	0.7273367173332688
+20261219	DSB	leave_celltype_out	T2P-M6 MLP	0.7300731562615275
+20261220	CLR	random_donor	M0 protein train mean	
+20261220	CLR	random_donor	M1 celltype.l2 mean	0.7004855434373418
+20261220	CLR	random_donor	M2 cognate RNA linear	0.4013572897906633
+20261220	CLR	random_donor	M3 transcriptome latent ridge	0.8569514468458622
+20261220	CLR	random_donor	M4 cognate + latent ridge	0.8590993132203871
+20261220	CLR	random_donor	GATention	0.9028197291696352
+20261220	CLR	random_donor	Oracle celltype x donor	0.8697815863606588
+20261220	CLR	random_donor	T2Pdecoder (paper)	0.8049240726206627
+20261220	CLR	random_donor	T2P-M0 frozen encoder	0.263301411861263
+20261220	CLR	random_donor	T2P-M1 control	0.8152014492931526
+20261220	CLR	random_donor	T2P-M2 H1	0.8134268141297691
+20261220	CLR	random_donor	T2P-M3 H3	0.816798014944476
+20261220	CLR	random_donor	T2P-M4 H6	0.8157202748610133
+20261220	CLR	random_donor	T2P-M5 ALL	0.8168761728542197
+20261220	CLR	random_donor	T2P-M6 MLP	0.8252095463282952
+20261220	CLR	leave_donor_out	M0 protein train mean	
+20261220	CLR	leave_donor_out	M1 celltype.l2 mean	0.6781954451281468
+20261220	CLR	leave_donor_out	M2 cognate RNA linear	0.373968165912873
+20261220	CLR	leave_donor_out	M3 transcriptome latent ridge	0.6460882132767976
+20261220	CLR	leave_donor_out	M4 cognate + latent ridge	0.653433040694419
+20261220	CLR	leave_donor_out	GATention	0.7984856532926263
+20261220	CLR	leave_donor_out	Oracle celltype x donor	0.697124738090663
+20261220	CLR	leave_donor_out	T2Pdecoder (paper)	0.580390120352271
+20261220	CLR	leave_donor_out	T2P-M0 frozen encoder	0.10164186276982488
+20261220	CLR	leave_donor_out	T2P-M1 control	0.5906382820244627
+20261220	CLR	leave_donor_out	T2P-M2 H1	0.5908654757306794
+20261220	CLR	leave_donor_out	T2P-M3 H3	0.5910531262285357
+20261220	CLR	leave_donor_out	T2P-M4 H6	0.5906382820244627
+20261220	CLR	leave_donor_out	T2P-M5 ALL	0.6008733584895243
+20261220	CLR	leave_donor_out	T2P-M6 MLP	0.6173021236284618
+20261220	CLR	leave_celltype_out	M0 protein train mean	
+20261220	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261220	CLR	leave_celltype_out	M2 cognate RNA linear	0.23897075469036322
+20261220	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.7015057563331586
+20261220	CLR	leave_celltype_out	M4 cognate + latent ridge	0.7090893892788952
+20261220	CLR	leave_celltype_out	GATention	0.7507077447168923
+20261220	CLR	leave_celltype_out	Oracle celltype x donor	0.8066432065807205
+20261220	CLR	leave_celltype_out	T2Pdecoder (paper)	0.5663613562585665
+20261220	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.13245369051028927
+20261220	CLR	leave_celltype_out	T2P-M1 control	0.5991799130497227
+20261220	CLR	leave_celltype_out	T2P-M2 H1	0.5987045944226822
+20261220	CLR	leave_celltype_out	T2P-M3 H3	0.6383940013561678
+20261220	CLR	leave_celltype_out	T2P-M4 H6	0.5994622232919682
+20261220	CLR	leave_celltype_out	T2P-M5 ALL	0.6373300426349846
+20261220	CLR	leave_celltype_out	T2P-M6 MLP	0.63999799328047
+20261220	DSB	random_donor	M0 protein train mean	
+20261220	DSB	random_donor	M1 celltype.l2 mean	0.7384595083596244
+20261220	DSB	random_donor	M2 cognate RNA linear	0.36859853503804113
+20261220	DSB	random_donor	M3 transcriptome latent ridge	0.8046013410529937
+20261220	DSB	random_donor	M4 cognate + latent ridge	0.8104296214437956
+20261220	DSB	random_donor	GATention	0.867400211539122
+20261220	DSB	random_donor	Oracle celltype x donor	0.8530845989169449
+20261220	DSB	random_donor	T2Pdecoder (paper)	0.7558500729292543
+20261220	DSB	random_donor	T2P-M0 frozen encoder	0.2478618839412532
+20261220	DSB	random_donor	T2P-M1 control	0.768069122047383
+20261220	DSB	random_donor	T2P-M2 H1	0.7684582023773989
+20261220	DSB	random_donor	T2P-M3 H3	0.7695438670202989
+20261220	DSB	random_donor	T2P-M4 H6	0.7656866265601088
+20261220	DSB	random_donor	T2P-M5 ALL	0.7714373705752406
+20261220	DSB	random_donor	T2P-M6 MLP	0.7773798578520497
+20261220	DSB	leave_donor_out	M0 protein train mean	
+20261220	DSB	leave_donor_out	M1 celltype.l2 mean	0.6587146277142018
+20261220	DSB	leave_donor_out	M2 cognate RNA linear	0.4030315608646712
+20261220	DSB	leave_donor_out	M3 transcriptome latent ridge	0.6314815991791118
+20261220	DSB	leave_donor_out	M4 cognate + latent ridge	0.6274270542840537
+20261220	DSB	leave_donor_out	GATention	0.7924307972284669
+20261220	DSB	leave_donor_out	Oracle celltype x donor	0.6782179561776887
+20261220	DSB	leave_donor_out	T2Pdecoder (paper)	0.5639558910609055
+20261220	DSB	leave_donor_out	T2P-M0 frozen encoder	0.2007311035948659
+20261220	DSB	leave_donor_out	T2P-M1 control	0.5847295201410097
+20261220	DSB	leave_donor_out	T2P-M2 H1	0.5866500978227078
+20261220	DSB	leave_donor_out	T2P-M3 H3	0.5665435986160164
+20261220	DSB	leave_donor_out	T2P-M4 H6	0.5832515388059791
+20261220	DSB	leave_donor_out	T2P-M5 ALL	0.5717157783728272
+20261220	DSB	leave_donor_out	T2P-M6 MLP	0.5880072926303825
+20261220	DSB	leave_celltype_out	M0 protein train mean	
+20261220	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261220	DSB	leave_celltype_out	M2 cognate RNA linear	0.2341762119411529
+20261220	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.6011176604658939
+20261220	DSB	leave_celltype_out	M4 cognate + latent ridge	0.6137948343576497
+20261220	DSB	leave_celltype_out	GATention	0.7134652512529225
+20261220	DSB	leave_celltype_out	Oracle celltype x donor	0.7238621529503044
+20261220	DSB	leave_celltype_out	T2Pdecoder (paper)	0.45050789987752726
+20261220	DSB	leave_celltype_out	T2P-M0 frozen encoder	-0.015925178596619006
+20261220	DSB	leave_celltype_out	T2P-M1 control	0.5118594427791165
+20261220	DSB	leave_celltype_out	T2P-M2 H1	0.5123608033463114
+20261220	DSB	leave_celltype_out	T2P-M3 H3	0.5128799391342382
+20261220	DSB	leave_celltype_out	T2P-M4 H6	0.5104207497637777
+20261220	DSB	leave_celltype_out	T2P-M5 ALL	0.5142240438492345
+20261220	DSB	leave_celltype_out	T2P-M6 MLP	0.5113286697209298
+20261221	CLR	random_donor	M0 protein train mean	
+20261221	CLR	random_donor	M1 celltype.l2 mean	0.6436578053020163
+20261221	CLR	random_donor	M2 cognate RNA linear	0.3628965590014393
+20261221	CLR	random_donor	M3 transcriptome latent ridge	0.8291706439167958
+20261221	CLR	random_donor	M4 cognate + latent ridge	0.835989142107147
+20261221	CLR	random_donor	GATention	0.9178280237044106
+20261221	CLR	random_donor	Oracle celltype x donor	0.8520486501975093
+20261221	CLR	random_donor	T2Pdecoder (paper)	0.7860629698126714
+20261221	CLR	random_donor	T2P-M0 frozen encoder	0.22735577496718767
+20261221	CLR	random_donor	T2P-M1 control	0.7929523127709501
+20261221	CLR	random_donor	T2P-M2 H1	0.7915423776001271
+20261221	CLR	random_donor	T2P-M3 H3	0.804338434156624
+20261221	CLR	random_donor	T2P-M4 H6	0.7914924133953783
+20261221	CLR	random_donor	T2P-M5 ALL	0.8070345125879965
+20261221	CLR	random_donor	T2P-M6 MLP	0.8124386012011294
+20261221	CLR	leave_donor_out	M0 protein train mean	
+20261221	CLR	leave_donor_out	M1 celltype.l2 mean	0.7369101044965469
+20261221	CLR	leave_donor_out	M2 cognate RNA linear	0.4038720834140274
+20261221	CLR	leave_donor_out	M3 transcriptome latent ridge	0.6987744686413069
+20261221	CLR	leave_donor_out	M4 cognate + latent ridge	0.7092342879766915
+20261221	CLR	leave_donor_out	GATention	0.7844054685775251
+20261221	CLR	leave_donor_out	Oracle celltype x donor	0.8071635377005717
+20261221	CLR	leave_donor_out	T2Pdecoder (paper)	0.6570152453594882
+20261221	CLR	leave_donor_out	T2P-M0 frozen encoder	0.33717006897840973
+20261221	CLR	leave_donor_out	T2P-M1 control	0.6652660612089345
+20261221	CLR	leave_donor_out	T2P-M2 H1	0.6653214217592419
+20261221	CLR	leave_donor_out	T2P-M3 H3	0.6747624663828091
+20261221	CLR	leave_donor_out	T2P-M4 H6	0.6691099718143745
+20261221	CLR	leave_donor_out	T2P-M5 ALL	0.6769454464902473
+20261221	CLR	leave_donor_out	T2P-M6 MLP	0.6766061018953293
+20261221	CLR	leave_celltype_out	M0 protein train mean	
+20261221	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261221	CLR	leave_celltype_out	M2 cognate RNA linear	0.1822203361011969
+20261221	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.6811619050947777
+20261221	CLR	leave_celltype_out	M4 cognate + latent ridge	0.6994916659656545
+20261221	CLR	leave_celltype_out	GATention	0.7585651967154857
+20261221	CLR	leave_celltype_out	Oracle celltype x donor	0.7597601201562443
+20261221	CLR	leave_celltype_out	T2Pdecoder (paper)	0.6071169339955467
+20261221	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.1282758016862063
+20261221	CLR	leave_celltype_out	T2P-M1 control	0.6408856960880083
+20261221	CLR	leave_celltype_out	T2P-M2 H1	0.6397916448494483
+20261221	CLR	leave_celltype_out	T2P-M3 H3	0.6622828507221571
+20261221	CLR	leave_celltype_out	T2P-M4 H6	0.6410686173691954
+20261221	CLR	leave_celltype_out	T2P-M5 ALL	0.6663660039382583
+20261221	CLR	leave_celltype_out	T2P-M6 MLP	0.6621378699413382
+20261221	DSB	random_donor	M0 protein train mean	
+20261221	DSB	random_donor	M1 celltype.l2 mean	0.7096759071816303
+20261221	DSB	random_donor	M2 cognate RNA linear	0.3918852587816165
+20261221	DSB	random_donor	M3 transcriptome latent ridge	0.7845098536371952
+20261221	DSB	random_donor	M4 cognate + latent ridge	0.7925426560076362
+20261221	DSB	random_donor	GATention	0.8918327168595632
+20261221	DSB	random_donor	Oracle celltype x donor	0.8365015809346564
+20261221	DSB	random_donor	T2Pdecoder (paper)	0.7718000536928766
+20261221	DSB	random_donor	T2P-M0 frozen encoder	0.12956488883585887
+20261221	DSB	random_donor	T2P-M1 control	0.7739460287157458
+20261221	DSB	random_donor	T2P-M2 H1	0.7739460287157458
+20261221	DSB	random_donor	T2P-M3 H3	0.7778007298253986
+20261221	DSB	random_donor	T2P-M4 H6	0.7750174004693154
+20261221	DSB	random_donor	T2P-M5 ALL	0.7771248458815574
+20261221	DSB	random_donor	T2P-M6 MLP	0.780884341566241
+20261221	DSB	leave_donor_out	M0 protein train mean	
+20261221	DSB	leave_donor_out	M1 celltype.l2 mean	0.736981477476633
+20261221	DSB	leave_donor_out	M2 cognate RNA linear	0.35047925229186283
+20261221	DSB	leave_donor_out	M3 transcriptome latent ridge	0.693146823626682
+20261221	DSB	leave_donor_out	M4 cognate + latent ridge	0.6975755156662378
+20261221	DSB	leave_donor_out	GATention	0.7853282572863527
+20261221	DSB	leave_donor_out	Oracle celltype x donor	0.7798880640693379
+20261221	DSB	leave_donor_out	T2Pdecoder (paper)	0.6811576738385872
+20261221	DSB	leave_donor_out	T2P-M0 frozen encoder	0.25350371109467984
+20261221	DSB	leave_donor_out	T2P-M1 control	0.6918411961526506
+20261221	DSB	leave_donor_out	T2P-M2 H1	0.6918411961526506
+20261221	DSB	leave_donor_out	T2P-M3 H3	0.694378206409361
+20261221	DSB	leave_donor_out	T2P-M4 H6	0.6922371171781849
+20261221	DSB	leave_donor_out	T2P-M5 ALL	0.6951259538011076
+20261221	DSB	leave_donor_out	T2P-M6 MLP	0.69027303352258
+20261221	DSB	leave_celltype_out	M0 protein train mean	
+20261221	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261221	DSB	leave_celltype_out	M2 cognate RNA linear	0.15750660431836466
+20261221	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.5601311436571552
+20261221	DSB	leave_celltype_out	M4 cognate + latent ridge	0.568328781045544
+20261221	DSB	leave_celltype_out	GATention	0.7016527293983941
+20261221	DSB	leave_celltype_out	Oracle celltype x donor	0.6893802710393986
+20261221	DSB	leave_celltype_out	T2Pdecoder (paper)	0.5089819413518836
+20261221	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.013549308057978578
+20261221	DSB	leave_celltype_out	T2P-M1 control	0.5393829260881284
+20261221	DSB	leave_celltype_out	T2P-M2 H1	0.5393829260881284
+20261221	DSB	leave_celltype_out	T2P-M3 H3	0.533231500572541
+20261221	DSB	leave_celltype_out	T2P-M4 H6	0.5394597513094623
+20261221	DSB	leave_celltype_out	T2P-M5 ALL	0.5376793375348289
+20261221	DSB	leave_celltype_out	T2P-M6 MLP	0.5369314719025702
+20261222	CLR	random_donor	M0 protein train mean	
+20261222	CLR	random_donor	M1 celltype.l2 mean	0.6948622535628757
+20261222	CLR	random_donor	M2 cognate RNA linear	0.37966723856636714
+20261222	CLR	random_donor	M3 transcriptome latent ridge	0.8479081260763222
+20261222	CLR	random_donor	M4 cognate + latent ridge	0.8562744408562937
+20261222	CLR	random_donor	GATention	0.9103632882198005
+20261222	CLR	random_donor	Oracle celltype x donor	0.8736256451461675
+20261222	CLR	random_donor	T2Pdecoder (paper)	0.8137579364074305
+20261222	CLR	random_donor	T2P-M0 frozen encoder	0.2907172798436966
+20261222	CLR	random_donor	T2P-M1 control	0.8118801265878448
+20261222	CLR	random_donor	T2P-M2 H1	0.8117755534799771
+20261222	CLR	random_donor	T2P-M3 H3	0.8219534847007057
+20261222	CLR	random_donor	T2P-M4 H6	0.8151152114404534
+20261222	CLR	random_donor	T2P-M5 ALL	0.8173117128562304
+20261222	CLR	random_donor	T2P-M6 MLP	0.8163519088632157
+20261222	CLR	leave_donor_out	M0 protein train mean	
+20261222	CLR	leave_donor_out	M1 celltype.l2 mean	0.6721965986281174
+20261222	CLR	leave_donor_out	M2 cognate RNA linear	0.3710862747149981
+20261222	CLR	leave_donor_out	M3 transcriptome latent ridge	0.6453918933259404
+20261222	CLR	leave_donor_out	M4 cognate + latent ridge	0.6565070578156217
+20261222	CLR	leave_donor_out	GATention	0.8006961618781355
+20261222	CLR	leave_donor_out	Oracle celltype x donor	0.6963056499148437
+20261222	CLR	leave_donor_out	T2Pdecoder (paper)	0.5958035625872258
+20261222	CLR	leave_donor_out	T2P-M0 frozen encoder	0.19038645649427458
+20261222	CLR	leave_donor_out	T2P-M1 control	0.6137226724076694
+20261222	CLR	leave_donor_out	T2P-M2 H1	0.6137226724076694
+20261222	CLR	leave_donor_out	T2P-M3 H3	0.6251638167277263
+20261222	CLR	leave_donor_out	T2P-M4 H6	0.6216544648308456
+20261222	CLR	leave_donor_out	T2P-M5 ALL	0.6278683564893568
+20261222	CLR	leave_donor_out	T2P-M6 MLP	0.6340424173525376
+20261222	CLR	leave_celltype_out	M0 protein train mean	
+20261222	CLR	leave_celltype_out	M1 celltype.l2 mean	
+20261222	CLR	leave_celltype_out	M2 cognate RNA linear	0.27674628663069295
+20261222	CLR	leave_celltype_out	M3 transcriptome latent ridge	0.7182026722682928
+20261222	CLR	leave_celltype_out	M4 cognate + latent ridge	0.721961126526034
+20261222	CLR	leave_celltype_out	GATention	0.7955190822808513
+20261222	CLR	leave_celltype_out	Oracle celltype x donor	0.8661431696932691
+20261222	CLR	leave_celltype_out	T2Pdecoder (paper)	0.6461429975595809
+20261222	CLR	leave_celltype_out	T2P-M0 frozen encoder	0.43807330884363704
+20261222	CLR	leave_celltype_out	T2P-M1 control	0.6574525490360013
+20261222	CLR	leave_celltype_out	T2P-M2 H1	0.6600366126186383
+20261222	CLR	leave_celltype_out	T2P-M3 H3	0.6567306255323375
+20261222	CLR	leave_celltype_out	T2P-M4 H6	0.6602225845164504
+20261222	CLR	leave_celltype_out	T2P-M5 ALL	0.6562982761413575
+20261222	CLR	leave_celltype_out	T2P-M6 MLP	0.6405243278838088
+20261222	DSB	random_donor	M0 protein train mean	
+20261222	DSB	random_donor	M1 celltype.l2 mean	0.7543920133113102
+20261222	DSB	random_donor	M2 cognate RNA linear	0.37423307571349385
+20261222	DSB	random_donor	M3 transcriptome latent ridge	0.8030201583699896
+20261222	DSB	random_donor	M4 cognate + latent ridge	0.8107108656120581
+20261222	DSB	random_donor	GATention	0.8706971390320446
+20261222	DSB	random_donor	Oracle celltype x donor	0.8493652203075865
+20261222	DSB	random_donor	T2Pdecoder (paper)	0.7911513437022828
+20261222	DSB	random_donor	T2P-M0 frozen encoder	0.2374395344461176
+20261222	DSB	random_donor	T2P-M1 control	0.791560779273206
+20261222	DSB	random_donor	T2P-M2 H1	0.78742993899387
+20261222	DSB	random_donor	T2P-M3 H3	0.7924012487241071
+20261222	DSB	random_donor	T2P-M4 H6	0.7918515018360893
+20261222	DSB	random_donor	T2P-M5 ALL	0.7926520377227675
+20261222	DSB	random_donor	T2P-M6 MLP	0.788863010627145
+20261222	DSB	leave_donor_out	M0 protein train mean	
+20261222	DSB	leave_donor_out	M1 celltype.l2 mean	0.6563032777113307
+20261222	DSB	leave_donor_out	M2 cognate RNA linear	0.39447303309102955
+20261222	DSB	leave_donor_out	M3 transcriptome latent ridge	0.6333501955160015
+20261222	DSB	leave_donor_out	M4 cognate + latent ridge	0.6337091040544298
+20261222	DSB	leave_donor_out	GATention	0.7958196501849615
+20261222	DSB	leave_donor_out	Oracle celltype x donor	0.6912957475791809
+20261222	DSB	leave_donor_out	T2Pdecoder (paper)	0.6325195724502036
+20261222	DSB	leave_donor_out	T2P-M0 frozen encoder	0.20383812132086393
+20261222	DSB	leave_donor_out	T2P-M1 control	0.6443248737708893
+20261222	DSB	leave_donor_out	T2P-M2 H1	0.6438312307370653
+20261222	DSB	leave_donor_out	T2P-M3 H3	0.6422441101469598
+20261222	DSB	leave_donor_out	T2P-M4 H6	0.6438026158335608
+20261222	DSB	leave_donor_out	T2P-M5 ALL	0.6385353166864575
+20261222	DSB	leave_donor_out	T2P-M6 MLP	0.6447972353689411
+20261222	DSB	leave_celltype_out	M0 protein train mean	
+20261222	DSB	leave_celltype_out	M1 celltype.l2 mean	
+20261222	DSB	leave_celltype_out	M2 cognate RNA linear	0.27277687317039645
+20261222	DSB	leave_celltype_out	M3 transcriptome latent ridge	0.6301217169262819
+20261222	DSB	leave_celltype_out	M4 cognate + latent ridge	0.6336373469611701
+20261222	DSB	leave_celltype_out	GATention	0.7152734189253449
+20261222	DSB	leave_celltype_out	Oracle celltype x donor	0.8144240371716136
+20261222	DSB	leave_celltype_out	T2Pdecoder (paper)	0.3943603694886236
+20261222	DSB	leave_celltype_out	T2P-M0 frozen encoder	0.12688543664292595
+20261222	DSB	leave_celltype_out	T2P-M1 control	0.46154771049207577
+20261222	DSB	leave_celltype_out	T2P-M2 H1	0.46141491572304705
+20261222	DSB	leave_celltype_out	T2P-M3 H3	0.5397628366244629
+20261222	DSB	leave_celltype_out	T2P-M4 H6	0.4732045272844132
+20261222	DSB	leave_celltype_out	T2P-M5 ALL	0.541196737958507
+20261222	DSB	leave_celltype_out	T2P-M6 MLP	0.5425066580273428

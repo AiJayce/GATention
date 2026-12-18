@@ -1,0 +1,19 @@
+against	reference	target	split	seeds	gatention	reference_rho	seeds_positive	median_delta	delta_min	delta_max	verdict
+M4	M4 cognate + latent ridge	CLR	leave_celltype_out	8	0.7718	0.7155	8	0.0477	0.0338	0.0652	win
+M4	M4 cognate + latent ridge	CLR	leave_donor_out	8	0.851	0.7791	8	0.0444	0.0363	0.1319	win
+M4	M4 cognate + latent ridge	CLR	random_donor	8	0.9196	0.8595	8	0.0331	0.0315	0.0592	win
+M4	M4 cognate + latent ridge	DSB	leave_celltype_out	8	0.7076	0.6064	8	0.0734	0.0611	0.091	win
+M4	M4 cognate + latent ridge	DSB	leave_donor_out	8	0.8365	0.7465	8	0.0559	0.0542	0.0971	win
+M4	M4 cognate + latent ridge	DSB	random_donor	8	0.8855	0.8103	8	0.0476	0.0382	0.0626	win
+Oracle	Oracle celltype x donor	CLR	leave_celltype_out	8	0.7718	0.8453	1	-0.0398	-0.1011	0.0071	loss
+Oracle	Oracle celltype x donor	CLR	leave_donor_out	8	0.851	0.845	6	0.0174	-0.0157	0.1013	undecided
+Oracle	Oracle celltype x donor	CLR	random_donor	8	0.9196	0.8743	8	0.0221	0.0133	0.0408	win
+Oracle	Oracle celltype x donor	DSB	leave_celltype_out	8	0.7076	0.7492	1	-0.035	-0.1544	0.0073	loss
+Oracle	Oracle celltype x donor	DSB	leave_donor_out	8	0.8365	0.801	6	0.0152	-0.011	0.052	undecided
+Oracle	Oracle celltype x donor	DSB	random_donor	8	0.8855	0.8432	8	0.0208	0.0072	0.0255	win
+T2P best	T2P-M5 ALL	CLR	leave_celltype_out	8	0.7718	0.6613	8	0.1036	0.0675	0.1182	win
+T2P best	T2P-M5 ALL	CLR	leave_donor_out	8	0.851	0.7553	8	0.0809	0.0576	0.1789	win
+T2P best	T2P-M5 ALL	CLR	random_donor	8	0.9196	0.8266	8	0.0657	0.0541	0.0891	win
+T2P best	T2P-M5 ALL	DSB	leave_celltype_out	8	0.7076	0.5363	8	0.145	0.074	0.1651	win
+T2P best	T2P-M5 ALL	DSB	leave_donor_out	8	0.8365	0.7352	8	0.0774	0.0605	0.1454	win
+T2P best	T2P-M5 ALL	DSB	random_donor	8	0.8855	0.7875	8	0.0812	0.0631	0.0881	win

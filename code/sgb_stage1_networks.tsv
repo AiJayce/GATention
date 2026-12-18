@@ -1,0 +1,7 @@
+split	network	genes	modules	resolution	stability	gat_edges	val_mse	zero_mse	seconds
+random_donor	coding	15228	160	8.0	0.57	56737	0.1758	0.3765	484
+random_donor	biogat	20444	75	4.0	0.566	75803	0.1367	0.2925	435
+leave_donor_out	coding	15228	201	10.0	0.557	56620	0.1751	0.3721	261
+leave_donor_out	biogat	20445	386	20.0	0.652	75684	0.1354	0.2876	439
+leave_celltype_out	coding	15330	112	6.0	0.591	57047	0.1824	0.4001	279
+leave_celltype_out	biogat	20703	381	20.0	0.725	76638	0.1401	0.3058	556

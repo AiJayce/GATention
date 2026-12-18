@@ -1,0 +1,24 @@
+# Data: the Hao 2021 PBMC CITE-seq reference is 2-4 GB. See README for how to get it.
+data/
+
+# Run caches: metacell matrices, Stage-1 networks, per-model predictions (~13 GB).
+code/scgat_benchmark_cache*/
+code/scgat_gatention_graphs*/
+
+# Logs
+code/*.log
+
+# Artifacts of SCGAT_QUICK=1 runs: code checks, not results.
+code/*_quick*.tsv
+code/*_quick*.json
+code/figures/*_quick*.png
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venvs/
+
+# Machine-local paths (kernel name, where the GATention_CPTAC checkout lives).
+code/local_paths.json
