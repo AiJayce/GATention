@@ -35,7 +35,7 @@ flowchart TD
 
 Notebook 01 learns the gene network from RNA alone and trains the protein predictor. Notebooks 02 and 03 reuse the saved network (`gat_grn_model.pt`, `gat_grn_edges.tsv`, `gat_grn_modules.tsv`) and refit the kernel regression on their own training cell lines.
 
-### GATention on CPTAC
+### GATention Architecture
 
 The diagram above shows the cell-line version in this repository. The figure below shows the full pipeline of the later version for CPTAC patient samples. The core is the same: a gated GATv2 network, Leiden modules, module attention kernels and one kernel ridge per protein. It adds a second gene network, biological annotations and a correction for each cancer type.
 
