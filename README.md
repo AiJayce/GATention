@@ -184,13 +184,111 @@ Both cross-validations use only Train cell lines and keep each tissue in a singl
 
 - **Prediction Accuracy:** On the Sanger proteomics data (8,294 proteins, 146 validation cell lines), GATention raises the mean per-protein Spearman ρ from 0.356 (attention → MLP) to **0.419**. Pooled Spearman across all validation pairs is 0.891.
 
-<img src="figures/overview/benchmark_model_comparison.png" width="100%" alt="Benchmark against T2Pdecoder models" />
-
-- **Benchmark Performance:** Against T2Pdecoder (paper) and the seven T2Pdecoder mechanism-study models (M0–M6), GATention ranks first on all three splits (median ρ 0.676 / 0.607 / 0.644) and wins all 8 extra held-out-tissue splits (mean 0.585, SD 0.014).
+- **Benchmark Performance:** Against T2Pdecoder (paper) and the seven T2Pdecoder mechanism-study models (M0–M6), GATention ranks first on all three splits (median ρ 0.676 / 0.607 / 0.644) and wins all 8 extra held-out-tissue splits (mean 0.585, SD 0.014). See [Benchmark](#benchmark) for figures and full tables.
 
 <img src="figures/overview/reason_own_module.png" width="100%" alt="Failure proteins concentrated in the ribosome module" />
 
 - **Biological Interpretation:** The hardest proteins to predict are concentrated in the ribosome module (module 120). Their residuals move together, which points to a protein-level shared factor (complex stoichiometry) that RNA alone does not carry.
+
+## Benchmark
+
+GATention is compared with eight T2Pdecoder-family models on the same cell lines, proteins, splits and scoring. Every model is fitted on each split's Train cell lines. Full run: [`trans2prot_benchmark_pilot.ipynb`](trans2prot_benchmark_pilot.ipynb); more detail: [Benchmark branch](../../tree/Benchmark).
+
+### Data and splits
+
+The panel has 923 cell lines from 28 tissues, 36,366 genes and 300 proteins. These proteins have no missing values and high variance, and each has its own RNA, so every model can run.
+
+| Split | Train / Test lines | Held out |
+|---|---:|---|
+| `random` | 738 / 185 | Random 20% of cell lines |
+| `leave_tissue_out` | 662 / 261 | 6 whole tissues |
+| `notebook_tvt` | 644 / 133 | Test lines of notebook 01 |
+| 8 extra tissue splits | 119–370 test lines | Other random sets of whole tissues |
+
+The main score is Spearman ρ across test cell lines, computed per protein and summarised by the median. MSE is pooled over all values, in protein z-score² units.
+
+### Comparison models
+
+| Model | What it is |
+|---|---|
+| T2Pdecoder (paper) | [Published recipe](https://github.com/Lucienxy/T2Pdecoder): contrastive RNA and protein encoders, then a protein VAE decoder. Retrained on each split |
+| M0 T2Pdecoder | Released tumour-trained encoders, frozen; only the decoder is fitted |
+| M1 control | M0 corrected with the protein's own RNA, by ridge regression |
+| M2-H1 | M1 + RNA × translation-efficiency priors (TEDD) |
+| M3-H3 | M1 + ribosome, initiation and elongation scores |
+| M4-H6 | M1 + RNA-binding-protein score (POSTAR3) |
+| M5-ALL | M1 + all of the above, 15 features |
+| M6-MLP | M3 features in a small neural network per protein |
+
+### Results on three splits
+
+<img src="figures/benchmark_model_comparison.png" width="100%" alt="Median Spearman, MSE and per-protein Spearman distribution of nine models on three splits" />
+
+*(a) Median per-protein ρ, (b) pooled MSE, (c) distribution of ρ over the 300 proteins.*
+
+| Model | ρ random | ρ tissue-out | ρ tvt | ρ mean | MSE random | MSE tissue-out | MSE tvt |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **GATention** | **0.676** | **0.607** | **0.644** | **0.643** | **0.523** | **0.682** | **0.529** |
+| M5-ALL | 0.486 | 0.459 | 0.483 | 0.476 | 0.692 | 0.874 | 0.669 |
+| M6-MLP | 0.474 | 0.440 | 0.487 | 0.467 | 0.700 | 0.899 | 0.670 |
+| M3-H3 | 0.465 | 0.431 | 0.489 | 0.462 | 0.706 | 0.907 | 0.675 |
+| T2Pdecoder (paper) | 0.520 | 0.287 | 0.505 | 0.438 | 0.764 | 1.085 | 0.748 |
+| M4-H6 | 0.444 | 0.421 | 0.417 | 0.428 | 0.733 | 0.919 | 0.719 |
+| M1 control | 0.386 | 0.386 | 0.394 | 0.389 | 0.768 | 0.977 | 0.745 |
+| M2-H1 | 0.386 | 0.386 | 0.393 | 0.389 | 0.768 | 0.977 | 0.745 |
+| M0 T2Pdecoder | 0.203 | 0.234 | 0.185 | 0.207 | 1.139 | 1.066 | 1.112 |
+
+GATention ranks first on both scores in every split. T2Pdecoder (paper) has the next best ρ when test tissues are also in Train, but falls to 0.287 when whole tissues are held out. M0 scores lowest; its encoders were trained on tumours, and only 280 of their 5,738 protein inputs exist in this panel.
+
+### Protein-by-protein comparison
+
+M5-ALL is the strongest comparison model on average. Each dot below is one protein; dots above the diagonal favour GATention.
+
+<img src="figures/benchmark_paired_vs_best_other.png" width="100%" alt="Per-protein Spearman of GATention against M5-ALL" />
+
+Median gain in ρ, with the share of proteins where GATention is better:
+
+| Split | vs T2Pdecoder (paper) | vs M0 | vs M5-ALL |
+|---|---:|---:|---:|
+| `random` | +0.131 (99.7%) | +0.468 (100.0%) | +0.172 (99.7%) |
+| `leave_tissue_out` | +0.289 (98.3%) | +0.335 (99.3%) | +0.126 (95.0%) |
+| `notebook_tvt` | +0.118 (97.0%) | +0.456 (100.0%) | +0.140 (99.0%) |
+
+### Observed and predicted values
+
+<img src="figures/benchmark_observed_vs_predicted.png" width="100%" alt="Observed against predicted protein z-scores for T2Pdecoder, M5-ALL and GATention" />
+
+*`random` split. GATention has the lowest RMSE (0.723, against 0.832 for M5-ALL and 0.874 for T2Pdecoder) and the highest pooled R² (0.448, against 0.269 and 0.193). All three models still pull extreme values towards the mean.*
+
+### Eight more held-out-tissue splits
+
+A single tissue split depends on which tissues are left out, so all nine models were run on eight more.
+
+<img src="figures/benchmark_tissue_seeds.png" width="100%" alt="Nine models on eight extra held-out-tissue splits" />
+
+| Model | Mean ρ | SD | Lowest | Highest | GATention wins | Mean MSE |
+|---|---:|---:|---:|---:|---:|---:|
+| **GATention** | **0.585** | **0.014** | **0.561** | **0.607** | n/a | **0.694** |
+| M5-ALL | 0.415 | 0.062 | 0.272 | 0.470 | 8 of 8 | 1.643 |
+| M4-H6 | 0.409 | 0.064 | 0.257 | 0.458 | 8 of 8 | 0.897 |
+| M3-H3 | 0.399 | 0.049 | 0.292 | 0.454 | 8 of 8 | 1.771 |
+| M6-MLP | 0.398 | 0.047 | 0.303 | 0.446 | 8 of 8 | 2.014 |
+| T2Pdecoder (paper) | 0.393 | 0.047 | 0.293 | 0.437 | 8 of 8 | 0.941 |
+| M1 control | 0.385 | 0.050 | 0.269 | 0.423 | 8 of 8 | 0.927 |
+| M2-H1 | 0.382 | 0.058 | 0.246 | 0.425 | 8 of 8 | 0.929 |
+| M0 T2Pdecoder | 0.187 | 0.078 | 0.013 | 0.244 | 8 of 8 | 1.230 |
+
+GATention wins every split against every model, and its score varies 3–5 times less between splits.
+
+### Which modules drive the predictions
+
+<img src="figures/benchmark_module_attribution.png" width="100%" alt="Learned attention weights and the modules with the largest share of prediction variance" />
+
+*(a) Learned attention weights β, (b) the modules with the largest share of prediction variance, (c) accuracy against how many modules a protein uses.*
+
+- On all three splits, attention favours modules reached through **2-hop** network paths, and smaller modules.
+- The largest contributors include a ribosomal module (120: RPS3, RPL7, RACK1) and one with mitochondrial proteins (19: MRPL4, COX5B). No module exceeds 4.6%.
+- These shares leave out the top-750 and neighbour kernels, which carry most of the prediction. In notebook 03, the modules account for a median 14% of its variance.
 
 ## Workflow
 
