@@ -35,6 +35,23 @@ flowchart TD
 
 Notebook 01 learns the gene network from RNA alone and trains the protein predictor. Notebooks 02 and 03 reuse the saved network (`gat_grn_model.pt`, `gat_grn_edges.tsv`, `gat_grn_modules.tsv`) and refit the kernel regression on their own training cell lines.
 
+### Inductive extension: proteins without measurements
+
+The pipeline above is transductive: each protein is predicted by a regression trained on its own measured values. The inductive extension predicts proteins that have no training measurements at all. It was developed on CPTAC tumours, where 7,782 proteins are measured in all 10 cohorts and another 7,302 only in some of them.
+
+<img src="figures/overview/gatention_inductive_pipeline.png" width="100%" alt="Inductive GATention pipeline in six steps: protein space, transductive backbone, protein sequence embedding, neighbour features, shared zero-shot head, extended prediction">
+
+*Inductive (zero-shot) GATention on CPTAC. Orange: labeled proteins, whose measurements are used for training. Grey and pink: unseen proteins, whose measurements are never used.*
+
+1. **Protein space.** The 7,782 proteins measured in every cohort are the labeled proteins. The other 7,302 are treated as unseen. Every protein has its cognate RNA.
+2. **Transductive backbone.** GATention predicts the labeled proteins. Training samples get 5-fold out-of-fold predictions, so the next steps never see a prediction fitted on the same sample.
+3. **Protein sequence embedding.** ESM-2 (650M) embeds each UniProt sequence. The embedding gives the 20 most similar labeled proteins and a 32-dimensional PCA descriptor.
+4. **Neighbour features.** An unseen protein is described by its cognate RNA, its GAT view and the predicted values of related labeled proteins: sequence neighbours, co-expressed genes, 1- and 2-hop network neighbours, and module and complex partners. Protein descriptors, such as RNA mean and variance and a translation prior, are added.
+5. **Shared zero-shot head.** One small neural network (two hidden layers of 256 units) is trained on all observed sample and labeled-protein pairs. Its weights are the same for every protein, so it can be applied to a protein it has never seen. Its design was chosen by hiding labeled proteins within the training set.
+6. **Extended prediction.** Transductive predictions for the 7,782 labeled proteins and zero-shot predictions for the 7,302 unseen ones together cover 15,084 proteins.
+
+The notebooks in this repository cover the transductive pipeline on cell lines. The code and data of the CPTAC extension are not included here, and the [Benchmark](#benchmark) below does not evaluate it.
+
 ## Algorithm
 
 GATention works in two stages. Steps 1–4 learn a gene network from RNA alone; steps 5–7 use that network to predict each protein. Numbers come from the saved run of [`trans2prot_eda.ipynb`](trans2prot_eda.ipynb).
