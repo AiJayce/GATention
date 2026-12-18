@@ -6,6 +6,35 @@
 > - **Single-cell RNA (scRNA-seq / CITE-seq):** use [**scGATention**](https://github.com/AiJayce/GATention/tree/scGATention), the single-cell version that predicts surface protein. Its method, benchmark and notebooks are on that branch.
 > - **Bulk RNA-seq:** you are in the right place. Read on below.
 
+## Pipeline
+
+```mermaid
+flowchart TD
+    subgraph N1["01 · trans2prot_eda.ipynb"]
+        direction TB
+        A["Bulk RNA-seq: 1,566 cell lines<br/>36,359 genes, log1p TPM"] --> C["Candidate graph<br/>top-16 correlated genes"]
+        C --> D["Gated GATv2<br/>rebuilds masked genes"]
+        D --> E["Gene network, 4 best neighbours<br/>→ 336 Leiden modules"]
+        D --> G["GAT view: genes re-predicted<br/>for each cell line"]
+        E --> H["Module kernels × module attention θ<br/>+ top-750 and neighbour kernels"]
+        G --> H
+        H --> I["Kernel ridge per protein<br/>trained on 644 cell lines"]
+        I --> J["Abundance of 8,294 proteins"]
+    end
+    K[("saved gene network")]
+    subgraph N2["02 · trans2prot_benchmark_pilot.ipynb"]
+        L["Refit on 300 proteins<br/>vs 8 T2Pdecoder models"] --> M["3 splits + 8 extra<br/>held-out-tissue splits"]
+    end
+    subgraph N3["03 · reason_finding.ipynb"]
+        Q["Refit on the same 300 proteins<br/>5 tissue-grouped folds"] --> R["Trace errors to module,<br/>gene and GAT neighbour"]
+    end
+    N1 --> K
+    K --> L
+    K --> Q
+```
+
+Notebook 01 learns the gene network from RNA alone and trains the protein predictor. Notebooks 02 and 03 reuse the saved network (`gat_grn_model.pt`, `gat_grn_edges.tsv`, `gat_grn_modules.tsv`) and refit the kernel regression on their own training cell lines.
+
 ## Algorithm
 
 - **Whole-transcriptome Gene Graph:** Uses every gene that is observed and variable in the training cell lines (36,359 genes, including lncRNAs and pseudogenes), with no expression filter. Each gene is linked to its 16 most correlated genes (log1p TPM, tissue-centred) to form the candidate graph.
