@@ -2,6 +2,10 @@
 
 **GATention** predicts protein abundance from bulk RNA-seq of cancer cell lines. It learns a gene–gene network with a gated graph attention network (GATv2), splits the network into Leiden modules, and predicts each protein with a kernel ridge regression whose kernel is an attention-weighted sum of module kernels.
 
+> **Which version should I use?**
+> - **Single-cell RNA (scRNA-seq / CITE-seq):** use [**scGATention**](https://github.com/AiJayce/GATention/tree/scGATention), the single-cell version that predicts surface protein. Its method, benchmark and notebooks are on that branch.
+> - **Bulk RNA-seq:** you are in the right place. Read on below.
+
 ## Algorithm
 
 - **Whole-transcriptome Gene Graph:** Uses every gene that is observed and variable in the training cell lines (36,359 genes, including lncRNAs and pseudogenes), with no expression filter. Each gene is linked to its 16 most correlated genes (log1p TPM, tissue-centred) to form the candidate graph.
