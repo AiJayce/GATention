@@ -37,13 +37,135 @@ Notebook 01 learns the gene network from RNA alone and trains the protein predic
 
 ## Algorithm
 
-- **Whole-transcriptome Gene Graph:** Uses every gene that is observed and variable in the training cell lines (36,359 genes, including lncRNAs and pseudogenes), with no expression filter. Each gene is linked to its 16 most correlated genes (log1p TPM, tissue-centred) to form the candidate graph.
-- **Gated GATv2 Network Learning:** A GATv2 with learnable per-edge gates (L1 penalty), a "sink" option and 16-dimensional gene embeddings is trained to reconstruct masked gene expression from neighbouring genes. The gates decide which candidate edges stay in the network.
-- **Edge Selection and Leiden Modules:** For each gene, the 4 neighbours with the highest gate × correlation score are kept (119,415 edges). Leiden clustering splits the network into 336 gene modules at a resolution chosen by stability, held-out coherence and a no-giant-module rule.
-- **Cell-specific GAT View:** For each cell line, the trained GAT re-predicts every gene from its neighbours using that cell line's own edge attention. This gives a second, network-smoothed view of the transcriptome.
-- **Module Kernels with GAT Module Attention:** Each protein's kernel is a weighted sum of module kernels (RNA + GAT view). The weights come from a softmax over 4 GAT-graph features of each protein–module pair (1-hop and 2-hop edge mass, own-module flag, module size), so only 4 attention parameters (β) are learned.
-- **Cognate-adaptive Neighbour Kernel:** A kernel on the protein's own gene and its 8 strongest GAT neighbours is added. Its weight grows with how well the protein tracks its own RNA in the training data.
-- **Rank-Gauss Kernel Ridge Regression:** Each protein is trained on rank-Gaussian scores and mapped back to its training distribution. All settings are chosen by tissue-grouped cross-validation inside the training set.
+GATention works in two stages. Steps 1–4 learn a gene network from RNA alone; steps 5–7 use that network to predict each protein. Numbers come from the saved run of [`trans2prot_eda.ipynb`](trans2prot_eda.ipynb).
+
+### 1. RNA input and candidate graph
+
+Every gene that is observed and variable in the Train cell lines is kept: **36,359 genes**, including lncRNAs and pseudogenes, with no expression filter. Each gene is centred on its Train mean within the tissue $`t(c)`$ of cell line $`c`$, then scaled and clipped. Centring stops tissue identity from creating gene–gene correlation:
+
+```math
+x_{cg}=\log(1+\mathrm{TPM}_{cg}),\qquad
+\tilde x_{cg}=\mathrm{clip}\!\left(\frac{x_{cg}-\mu_{t(c),g}}{\max(\sigma_g,\,0.1)},\,-10,\,10\right)
+```
+
+Each gene is linked to its 16 most positively correlated genes, giving 499,483 candidate edges. The GAT can only choose among these.
+
+### 2. Gated GATv2 network learning
+
+In each Train cell line, 25% of the genes are masked and rebuilt from their neighbours. For target gene $`i`$, neighbour $`j`$ and head $`k`$ (4 heads × 8 channels), let $`h_j`$ be the mask flag and $`e_i`$ a learned 16-dimensional gene embedding:
+
+```math
+f_j=\big[\tilde x_j(1-h_j)\,\Vert\,h_j\,\Vert\,e_j\big],\qquad
+s^{(k)}_{ij}=a_k^{\top}\,\mathrm{LeakyReLU}_{0.2}\!\left(W^{(k)}_{src}f_j+W^{(k)}_{tgt}e_i\right)
+```
+
+```math
+\alpha^{(k)}_{ij}=\frac{g_{ij}\,(1-h_j)\,\exp s^{(k)}_{ij}}{\exp\!\big(w_k^{\top}e_i+c_k\big)+\sum_{l\in N(i)}g_{il}\,(1-h_l)\,\exp s^{(k)}_{il}},\qquad g_{ij}=\mathrm{sigmoid}(\phi_{ij})
+```
+
+```math
+\hat x_i=\mathrm{MLP}\Big(\Big[\big\Vert_{k=1}^{4}\sum_{j\in N(i)}\alpha^{(k)}_{ij}V^{(k)}f_j\ \Big\Vert\ e_i\Big]\Big)
+```
+
+- **Attention** $`\alpha_{ij}`$ depends on the neighbour's current value, so the same neighbour can get a different weight in each cell line.
+- **Gate** $`g_{ij}`$ is a learned on/off switch for each edge, shared by all cell lines.
+- **Sink** (first term of the denominator) lets a gene use no neighbour, so closing one edge does not force weight onto the others.
+
+The loss is the error on the masked values $`M`$ plus a penalty that closes unhelpful gates:
+
+```math
+\mathcal L=\frac{1}{|M|}\sum_{(c,i)\in M}\big(\hat x_{ci}-\tilde x_{ci}\big)^2+0.02\,\bar g
+```
+
+On Validation cell lines the masked error is **0.453**, against 0.502 for a correlation-weighted average of the same neighbours and 0.785 for the gene mean.
+
+### 3. Edge selection and Leiden modules
+
+Each edge is scored by its learned gate times its Train correlation, and each gene keeps its 4 best neighbours:
+
+```math
+S_{ij}=g_{ij}\,r_{ij}
+```
+
+This leaves **119,415 edges**, which Leiden clustering splits into gene modules. The resolution is chosen from 17 values in three steps:
+
+1. Drop resolutions whose largest module holds more than 10% of the genes.
+2. Drop those with less than 90% of the best stability (agreement between clusterings after removing 10% of edges or changing the seed).
+3. Take the one with the highest coherence gain: the within-module correlation in Validation RNA, minus that of random modules of the same sizes.
+
+The result is **336 modules** (resolution 10, 3–675 genes each). The edge score measures how much a neighbour helps reconstruction, not regulatory direction or causality.
+
+### 4. Cell-specific GAT view
+
+The trained GAT re-predicts every gene of every cell line from its neighbours, hiding one of four gene groups at a time. Because attention depends on the cell line's own values, this gives a second, network-smoothed transcriptome for each cell line.
+
+### 5. Kernel for each protein
+
+The similarity of cell lines $`a`$ and $`b`$ for protein $`p`$ is a sum of three parts:
+
+```math
+K_p(a,b)=\underbrace{\sum_{m=1}^{M}\theta_{pm}\big[K^{RNA}_m+K^{GAT}_m\big]}_{\text{gene modules}}
++\underbrace{w_{750}\,K_{750}}_{\text{variable genes}}
++\underbrace{w_{nb}\,e^{\gamma c_p}\,K_{nb(p)}}_{\text{own gene and neighbours}}
+```
+
+```math
+K^{RNA}_m(a,b)=\sum_{g\in m}u_{ag}u_{bg},\quad u_{cg}=z_{cg}\sqrt{\sigma_g},\qquad
+K^{GAT}_m(a,b)=\sum_{g\in m}v_{ag}v_{bg}
+```
+
+| Term | Meaning |
+|---|---|
+| $`K^{RNA}_m`$ | Similarity over the genes of module $`m`$. $`z`$ is the Train z-score of log1p TPM (SD floor 0.1); $`\sqrt{\sigma_g}`$ gives variable genes more weight |
+| $`K^{GAT}_m`$ | The same on the GAT view, where $`v`$ is the z-scored view with the same weight |
+| $`K_{750}`$ | The 750 most variable genes plus all cognate genes (the genes that encode the proteins) |
+| $`K_{nb(p)}`$ | The protein's cognate gene and its 8 strongest GAT neighbours |
+| $`c_p`$ | Train Spearman between the protein and its own RNA, standardised over proteins. With $`\gamma=1`$, proteins that follow their RNA lean more on $`K_{nb(p)}`$ |
+
+Each part is scaled to a mean Train diagonal of 1.
+
+### 6. Module attention
+
+The weight of each module for each protein comes from where the protein's gene sits in the network:
+
+```math
+\theta_{pm}=M\cdot\frac{\exp(\beta^{\top}\psi_{pm})}{\sum_{m'=1}^{M}\exp(\beta^{\top}\psi_{pm'})},\qquad
+\psi_{pm}=\big[\log(1+H^{(1)}_{pm}),\ \log(1+H^{(2)}_{pm}),\ o_{pm},\ \log|m|\big]
+```
+
+$`H^{(1)}`$ and $`H^{(2)}`$ are the 1-hop and 2-hop edge-score mass from the protein's gene into module $`m`$, $`o_{pm}`$ is 1 if the module contains that gene, and $`|m|`$ is the module size. The features are standardised. **Only the 4 values of $`\beta`$ are learned**, shared by all proteins, which keeps the model stable with a few hundred cell lines.
+
+### 7. Rank-Gaussian kernel ridge regression
+
+The observed Train values of each protein are turned into rank-Gaussian scores, which limits the pull of outliers. The regression then has a closed form:
+
+```math
+y_{cp}=\Phi^{-1}\!\left(\frac{\mathrm{rank}(Y_{cp})-0.5}{n_p}\right),\qquad
+\hat\alpha_p=(K_p+\lambda I)^{-1}(y_p-\bar y_p),\qquad
+\hat y_p(c)=\bar y_p+\sum_{a\in Train}K_p(c,a)\,\hat\alpha_{pa}
+```
+
+Here $`n_p`$ is the number of Train cell lines in which the protein was measured; the others are left out of its fit. The prediction is mapped back to protein intensity through the protein's Train quantile function $`Q_p`$:
+
+```math
+\hat Y_{cp}=Q_p\big(\Phi(\hat y_p(c))\big)
+```
+
+**Why the prediction can be explained.** The kernel is a sum, so the score before the quantile step is exactly a sum of module contributions. This is what notebook 03 uses to trace errors back to modules and genes:
+
+```math
+\hat y_p(c)=\sum_{m}\underbrace{\theta_{pm}\sum_{a\in Train}\hat\alpha_{pa}\big[K^{RNA}_m+K^{GAT}_m\big](c,a)}_{\text{contribution of module }m}+\text{top-750 part}+\text{neighbour part}+\bar y_p
+```
+
+**How settings are chosen**
+
+| Setting | Chosen by | Selected |
+|---|---|---|
+| GAT checkpoint, Leiden resolution | Validation **RNA** only; no protein values | Step 2,500; resolution 10 |
+| $`\beta`$ | Gradient descent through the ridge solution, 4-fold CV on 400 Train proteins | 1-hop −0.04, 2-hop +0.30, own module −0.05, size +0.18 |
+| $`w_{750}`$, $`w_{nb}`$, $`\gamma`$, $`\lambda`$ | Grid search, 5-fold CV on 300 of those proteins | 1, 0.5, 1, 3.16 |
+
+Both cross-validations use only Train cell lines and keep each tissue in a single fold. With leave-one-out, cell lines of the same tissue would predict each other and the regularisation would be set too weak.
 
 ## Key Novelty
 
@@ -120,7 +242,7 @@ Raw data are not included in this repository. Place them under `data/raw/` and `
 
 ### 2. Methodological Advantages
 - Combines a learned gene network, module-level kernels and a small attention model (4 parameters), so it stays stable with a few hundred training cell lines.
-- Selects all settings with tissue-grouped cross-validation, which avoids the optimistic tuning that leave-one-out gives when cell lines of the same tissue predict each other.
+- Selects all kernel-regression settings with tissue-grouped cross-validation, which avoids the optimistic tuning that leave-one-out gives when cell lines of the same tissue predict each other.
 - Gives an exact additive decomposition of each prediction, not a post-hoc approximation.
 
 ### 3. Limitations
